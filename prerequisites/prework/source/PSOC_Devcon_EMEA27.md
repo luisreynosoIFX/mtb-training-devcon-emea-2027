@@ -104,7 +104,6 @@ Using the table at the front of this document, install or update **all** of the 
 | Tera Term, or other serial terminal | - | ✓ | ✓ | ✓ | ✓ | | ✓ |
 | Git for Windows | 2.55 | | | | | | ✓ |
 | Zephyr dependencies | - | | | | | ✓ | |
-| PSOC Programmer | 3.29.6.4838 | | | ✓ | | | |
 | J-Link Driver | v9.74 | ✓ | | | ✓ | | |
 | LLVM ARM Compiler | 19.1.5 | | ✓ | | ✓ | | |
 | Audacity | v3.7.5 | | ✓ | | | | |
@@ -157,18 +156,6 @@ A serial terminal will be used for some labs. [Tera Term](https://teratermprojec
 </div>
 
 3. Confirm installation by opening a command prompt and typing `git --version`.
-
-### Additional tools for PSOC™ Multi-Sense
-
-#### Install PSOC™ Programmer
-
-[PSOC™ Programmer](https://softwaretools.infineon.com/assets/com.ifx.tb.tool.psocprogrammer) installs tools for programming and debugging PSOC™ devices. The PSOC™ Multi-Sense track will use the **Bridge Control Panel**, which is installed with the PSOC™ Programmer.
-
-Once installed, the **Bridge Control Panel** should be accessible from the Windows search bar
-
-<div class="figure-images">
-<img src="assets/images/image_010.png" alt="Bridge Control Panel in Windows search bar" style="width:383px; max-width:100%; height:auto; display:block; margin:0 auto;" />
-</div>
 
 ### Additional tools for PSOC™ Control
 

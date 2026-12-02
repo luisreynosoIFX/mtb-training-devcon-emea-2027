@@ -81,8 +81,8 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td>10:10 AM - 11:20 AM</td>
 <td><strong>PSOC™ Control C3M6 architecture, peripherals, toolchain, and C3M5 differences</strong><br>Includes a hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>PSOC™ Edge memory usage</strong><br>Memory architecture, memory technologies, and low-power design.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 CAPSENSE™ deep dive, part 1</strong><br>Low-power multi-sense conversion, tools, and tuning labs on PSOC™ 4000T and 4100T Plus.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 Multi-Sense introduction</strong><br>Multi-Sense overview, low-power MSCLP CAPSENSE™ design, and a low-power CAPSENSE™ hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>PSOC™ 4 CAPSENSE™ deep dive, part 1</strong><br>Low-power multi-sense conversion, tools, and tuning labs on PSOC™ 4000T and 4100T Plus.<br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #2</td>
+<td rowspan="2"><strong>PSOC™ 4 Multi-Sense introduction</strong><br>Multi-Sense overview, low-power MSCLP CAPSENSE™ design, and a low-power CAPSENSE™ hands-on lab.<br><br>Presenter: CS FD #1<br>Lab proctor: CS FD #3</td>
 </tr>
 <tr><td>11:20 AM - 12:30 PM</td><td><strong>PSOC™ Control C3M6 hands-on lab, continued</strong><br><br>Presenter: TBD<br>Lab proctor: TBD</td></tr>
 <tr><td>12:30 PM - 1:30 PM</td><td colspan="4" align="center">Lunch</td></tr>
@@ -90,20 +90,20 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td>1:30 PM - 2:30 PM</td>
 <td rowspan="2"><strong>PSOC™ Control C3 Performance Line</strong><br>C3 P8 peripherals and hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Graphics, part 1</strong><br>Graphics debugging, RLAD compression, GUI development, and GPU optimization.<br><br>Presenter: India APPS<br>Lab proctor: TBD</td>
-<td><strong>PSOC™ 4 CAPSENSE™ deep dive, part 2</strong><br><br>Presenter: TBD<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>Inductive sensing basics and use cases</strong><br>Infineon inductive sensing (ISX), advantages of the fly-back method, sensor design and mechanical construction, and a hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td><strong>PSOC™ 4 CAPSENSE™ deep dive, part 2</strong><br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #2</td>
+<td rowspan="2"><strong>Inductive sensing basics and use cases</strong><br>Infineon inductive sensing (ISX), advantages of the fly-back method, sensor design and mechanical construction, and a hands-on lab.<br><br>Presenter: CS FD #1<br>Lab proctor: CS FD #3</td>
 </tr>
 <tr>
 <td>2:30 PM - 3:30 PM</td>
-<td><strong>CAPSENSE™ hardware design</strong><br>Capacitance, PCB layout, and sensor construction for PSOC™ 4000T and 4100T Plus.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td><strong>CAPSENSE™ hardware design</strong><br>Capacitance, PCB layout, and sensor construction for PSOC™ 4000T and 4100T Plus.<br><br>Presenter: CS FD #2</td>
 </tr>
 <tr><td>3:30 PM - 4:00 PM</td><td colspan="4" align="center">Break</td></tr>
 <tr>
 <td>4:00 PM - 5:00 PM</td>
 <td rowspan="2"><strong>PSOC™ Control C3 P8 PPCA deep dive</strong><br>Includes a hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Graphics, part 2</strong><br>Labs on graphics bring-up, rendering, and frame-rate optimization.<br><br>Presenter: India APPS<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 safety test library</strong><br>Safety tests for core peripherals, analog peripherals, and communications.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>Liquid level sensing basics and use cases</strong><br>Sensor design, advantages of PSOC™ Multi-Sense liquid level sensing, and a hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>PSOC™ 4 safety test library</strong><br>Safety tests for core peripherals, analog peripherals, and communications.<br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #2</td>
+<td rowspan="2"><strong>Liquid level sensing basics and use cases</strong><br>Sensor design, advantages of PSOC™ Multi-Sense liquid level sensing, and a hands-on lab.<br><br>Presenter: CS FD #1<br>Lab proctor: CS FD #3</td>
 </tr>
 <tr><td>5:00 PM - 6:00 PM</td></tr>
 <tr><td>6:00 PM - 8:30 PM</td><td colspan="4" align="center">Free evening</td></tr>
@@ -132,7 +132,7 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td><strong>Motor control fundamentals</strong><br>C3 peripherals, Motor Control Kit, MotorLib, and a sensorless FOC lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td><strong>Power factor correction (PFC) with PowerSuite™</strong><br>Digital power fundamentals, Power Library, kits, and demo preparation.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Designing a secure system, part 1</strong><br>Embedded security design principles and PSOC™ Edge security features.<br><br>Presenter: India APPS<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 liquid level sensing, part 1</strong><br>Tools, tuning, and labs for liquid-level and foam-rejection calibration.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>PSOC™ 4 liquid level sensing, part 1</strong><br>Tools, tuning, and labs for liquid-level and foam-rejection calibration.<br><br>Presenter: CS FD #2<br>Lab proctor: Kyle Reynolds</td>
 <td><strong>PSOC™ Edge device introduction</strong><br>Tool setup and a dual-core blank-project lab using the AI assistant.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
 </tr>
 <tr>
@@ -147,7 +147,7 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td rowspan="2"><strong>Motor startup, tuning, and adaptation</strong><br>Startup and monitoring lab, load profiling, and PID tuning.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>LLC power conversion with PowerSuite™</strong><br>Digital power fundamentals, Power Library, kits, and demo preparation.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Designing a secure system, part 2</strong><br>Extended Boot, Edge Protect Bootloader, encryption, and Trusted Firmware.<br><br>Presenter: India APPS<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 touchpad training</strong><br>Hands-on labs on touchpad sensing techniques.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>PSOC™ 4 touchpad training</strong><br>Hands-on labs on touchpad sensing techniques.<br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #1</td>
 <td rowspan="2"><strong>Graphics on PSOC™ Edge</strong><br>Hands-on labs with VGLite and LVGL.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
 </tr>
 <tr><td>2:30 PM - 3:30 PM</td></tr>
@@ -191,7 +191,7 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td><strong>Quad motor control</strong><br>Kit and software architecture, plus a Motor Suite GUI lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td><strong>PLECS TSP</strong><br>Introduction and RT Box example.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Voice and audio on PSOC™ Edge</strong><br>Digital microphone capture, noise and echo removal, and low-power on-device voice recognition.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>Advanced widget design, part 1</strong><br>Widget and gesture tuning for PSOC™ 4000T and 4100T Plus.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>Advanced widget design, part 1</strong><br>Widget and gesture tuning for PSOC™ 4000T and 4100T Plus.<br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #1</td>
 <td rowspan="2"><strong>PSOC™ Control device overview</strong><br>C3 roadmap, target applications, motor ecosystem, and peripherals overview; Motor Suite and library setup; labs on ADC, timers, and SVPWM using CORDIC.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 </tr>
 <tr>
@@ -203,7 +203,7 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td>1:30 PM - 2:30 PM</td>
 <td colspan="2" rowspan="2"><strong>ModusToolbox™ AI assistant and project migration</strong><br>Labs on migrating timer and analog code examples across devices or kits.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Object detection with DEEPCRAFT™ Studio</strong><br>Collect data, retrain a YOLO model, and deploy it to PSOC™ Edge.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>Advanced widget design, part 2</strong><br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>Advanced widget design, part 2</strong><br><br>Presenter: Kyle Reynolds<br>Lab proctor: CS FD #1</td>
 <td><strong>Motor control software fundamentals and kits overview</strong><br>FOC basics, Motor Control Library, and kit and tool setup.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@ This is a draft agenda. Training materials and download links are not yet availa
 <td>4:00 PM - 5:00 PM</td>
 <td colspan="2" rowspan="2"><strong>PSOC™ Control C3 P8 security</strong><br>Secure boot, boot ROM, provisioning, policies, and a hands-on lab.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 <td rowspan="2"><strong>Connectivity on PSOC™ Edge</strong><br>Wi-Fi, Bluetooth® Low Energy audio, virtual connectivity manager, and low-power network offloading.<br><br>Presenter: Luis Reynoso<br>Lab proctor: TBD</td>
-<td rowspan="2"><strong>PSOC™ 4 CAPSENSE™ built-in self-test (BIST)</strong><br>Hands-on labs using the BIST APIs.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
+<td rowspan="2"><strong>PSOC™ 4 CAPSENSE™ built-in self-test (BIST)</strong><br>Hands-on labs using the BIST APIs.<br><br>Presenter: CS FD #2<br>Lab proctor: Kyle Reynolds</td>
 <td rowspan="2"><strong>Motor startup, profiler, tuning, and adaptation</strong><br>Motor Profiler and PID Tuner, adapting to a different motor or power card; labs on parameter identification and PID tuning.<br><br>Presenter: TBD<br>Lab proctor: TBD</td>
 </tr>
 <tr><td>5:00 PM - 6:00 PM</td></tr>

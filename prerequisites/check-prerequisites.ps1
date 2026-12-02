@@ -36,7 +36,6 @@ $requirements = @(
     [pscustomobject]@{ Name = 'Zephyr: gperf'; Minimum = '-'; Tracks = @('Zephyr'); Commands = @('gperf') }
     [pscustomobject]@{ Name = 'Zephyr: Device Tree Compiler (dtc)'; Minimum = '1.4.6'; Tracks = @('Zephyr'); Commands = @('dtc') }
     [pscustomobject]@{ Name = 'Zephyr: west'; Minimum = '-'; Tracks = @('Zephyr'); Commands = @('west'); Optional = $true; NotFound = 'Not found in PATH; west is installed into a Python virtual environment during the lab' }
-    [pscustomobject]@{ Name = 'PSoC Programmer'; Minimum = '3.29.6.4838'; Tracks = @('PSOC Multi-Sense'); Pattern = '^PSoC Programmer' }
     [pscustomobject]@{ Name = 'J-Link Driver'; Minimum = '9.74'; Tracks = @('PSOC Control','Gold'); Pattern = '^J-Link' }
     [pscustomobject]@{ Name = 'LLVM ARM Compiler'; Minimum = '19.1.5'; Tracks = @('PSOC Edge','Gold'); Pattern = 'LLVM|Arm Toolchain for Embedded'; Commands = @('clang'); Paths = @("$env:USERPROFILE\*llvm*\bin\clang.exe", "$env:USERPROFILE\*llvm*\*\bin\clang.exe", "$env:USERPROFILE\Infineon\Tools\*llvm*\bin\clang.exe", "$env:USERPROFILE\Infineon\Tools\*llvm*\*\bin\clang.exe", "C:\Infineon\Tools\*llvm*\bin\clang.exe", "C:\Infineon\Tools\*llvm*\*\bin\clang.exe") }
     [pscustomobject]@{ Name = 'Audacity'; Minimum = '3.7.5'; Tracks = @('PSOC Edge'); Pattern = '^Audacity' }
