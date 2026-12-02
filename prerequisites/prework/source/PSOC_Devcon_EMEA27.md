@@ -356,14 +356,14 @@ GitHub Copilot or another AI assistant is not required for DevCon sessions, but 
 
 #### <span id="_Install_Zephyr_dependencies"></span>Install Zephyr dependencies
 
-1. Download prework bundle from <https://github.com/luisreynosoIFX/mtb-training-devcon-americas-2026/tree/main/zephyr>
+1. Download the [Zephyr prework bundle](https://github.com/luisreynosoIFX/mtb-training-devcon-emea-2027/raw/refs/heads/main/zephyr/zephyr-windows-training-prereqs.zip) and extract it.
 
 The exact destination folder doesn't matter — anywhere you can find again (e.g. Downloads or Desktop) is fine, as long as setup-zephyr-windows-deps.ps1 and gperf-dtc-windows-bundle.zip end up in the same folder after extracting.
 > **Note:** The ZIP file includes a README with these instructions and additional troubleshooting details.
 
 2. Open a regular (non-admin) PowerShell window and navigate into that folder (wherever you extracted or cloned it), e.g.
 
-   `cd zephyr-windows-training-prereqs`
+   `cd zephyr-windows-training-prereqs-main`
 
 3. Run the following command:
 
@@ -476,4 +476,4 @@ The first path is the command that runs in that command prompt. If it is outdate
 * Complete Lab #1 (hello world) using VSCode.
 
     * Self-learning session (using Eclipse) available at [github](https://github.com/Infineon/mtb-training-psoc-edge-e84-intro-ecosystem), with video at [Infineon Academy](https://infineon-academy.csod.com/samldefault.aspx?ouid=1&returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dC7F4F0FC-A976-4C1A-9A19-4C6C41C6238B).
-    * Updated lab manual using VSCode available at <https://luisreynosoifx.github.io/mtb-training-psoc-edge-e84-intro-ecosystem/pse84-introductory-ecosystem-e2-training-manual.html>
+    * Updated lab manual using VSCode available at <https://luisreynosoifx.github.io/mtb-training-devcon-emea-2027/edge-intro-ecosystem/PSE84_Introductory_Ecosystem_E2_Training_manual.html>

@@ -1,0 +1,1400 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Introductory training manual for the PSOC Edge E84 development ecosystem, with hands-on labs using ModusToolbox and Visual Studio Code.
+">
+      
+      
+        <meta name="author" content="Infineon Technologies AG">
+      
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+    
+    
+      
+        <title>Training manual - PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#getting-started-with-the-development-ecosystem-for-psoc-edge-e84-training-manual" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84" class="md-header__button md-logo" aria-label="PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Training manual
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Infineon/mtb-training-psoc-edge-e84-intro-ecosystem" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Infineon/mtb-training-psoc-edge-e84-intro-ecosystem
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84" class="md-nav__button md-logo" aria-label="PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    PSOC™ Edge Training - Getting started with the development ecosystem for PSOC™ Edge E84
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Infineon/mtb-training-psoc-edge-e84-intro-ecosystem" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Infineon/mtb-training-psoc-edge-e84-intro-ecosystem
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training manual
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="PSE84_Introductory_Ecosystem_E2_Training_manual.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#about-this-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About this document
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#required-development-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Required development tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware setup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lab-1-hello-world-and-blinky" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab 1: Hello world and Blinky
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lab-2-ipc-semaphores-using-pdl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab 2: IPC semaphores using PDL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendix-a-creating-a-psoc-edge-application-in-modustoolbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix A: Creating a PSOC™ Edge application in ModusToolbox™
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendix-b-kit_pse84_eval-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix B: KIT_PSE84_EVAL details
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#revision-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revision history
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disclaimer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Disclaimer
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="getting-started-with-the-development-ecosystem-for-psoc-edge-e84-training-manual">Getting started with the development ecosystem for PSOC™ Edge E84 training manual<a class="headerlink" href="#getting-started-with-the-development-ecosystem-for-psoc-edge-e84-training-manual" title="Permanent link">&para;</a></h1>
+<h2 id="about-this-document">About this document<a class="headerlink" href="#about-this-document" title="Permanent link">&para;</a></h2>
+<h3 id="scope-and-purpose">Scope and purpose<a class="headerlink" href="#scope-and-purpose" title="Permanent link">&para;</a></h3>
+<p>This document is the training manual for the "Getting started with the development ecosystem for PSOC™ Edge E84" training. It provides step-by-step instructions to create, configure, build, and run application code examples using ModusToolbox™ software and Visual Studio Code (VS Code).</p>
+<h3 id="intended-audience">Intended audience<a class="headerlink" href="#intended-audience" title="Permanent link">&para;</a></h3>
+<p>The document is intended for design engineers, technicians, and developers of electronic systems.</p>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>The PSOC™ Edge E84 series of Arm® Cortex®-M MCUs features high-performance, low-power, secure MCUs with advanced machine learning (ML) acceleration for next-generation AI/ML applications.</p>
+<p>The PSOC™ Edge E84 MCUs feature an Arm® Cortex®-M55 core with Helium™ DSP support, combined with the Ethos™-U55 NPU. They also include a low-power Cortex®-M33 core paired with Infineon's ultra-low-power NNLite hardware accelerator, along with advanced HMI capabilities such as graphics.</p>
+<p>This introductory training to the PSOC™ Edge development ecosystem provides an overview of its software and hardware tools, with step-by-step guidance to help you quickly build your first application.</p>
+<p>The training is divided into the following labs:</p>
+<ul>
+<li><a href="#lab-1-hello-world-and-blinky">Lab 1: Hello world and Blinky</a></li>
+<li><a href="#lab-2-ipc-semaphores-using-pdl">Lab 2: IPC semaphores using PDL</a></li>
+</ul>
+<p><a href="#appendix-a-creating-a-psoc-edge-application-in-modustoolbox">Appendix A</a> explains how to create an application, and <a href="#appendix-b-kit_pse84_eval-details">Appendix B</a> describes the KIT_PSE84_EVAL board.</p>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<p>Install all required software and hardware listed in the <a href="#required-development-tools">Required development tools</a> section.</p>
+<blockquote>
+<p><strong>Note:</strong> This training does not cover the basics of ModusToolbox™ and PSOC™ Edge. Before beginning the training, it is recommended to complete an introductory course or a getting-started guide to familiarize yourself with ModusToolbox™ and the PSOC™ Edge architecture.</p>
+</blockquote>
+<ul>
+<li>For an introduction to PSOC™, including a getting-started guide to ModusToolbox™, visit <a href="https://www.infineon.com/product-information/psocdeveloper">PSOC™ Developer Journey</a></li>
+<li>For PSOC™ Edge trainings, from beginner tutorials to advanced trainings, visit <a href="https://infineon-academy.csod.com/samldefault.aspx?ouid=1&amp;returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dphnxdriver%2526routename%253dAdmin%252fPlayerPageRedirectHandler%2526Route%253d%25252flms-learner-playlist%25252fPlaylistDetails%2526Parameters%253dplaylistId%25253d8f04565f-88f4-4ca7-83b3-22e501656fbd">PSOC™ Edge E84 training collection</a></li>
+<li>To start a first application for PSOC™ Edge with ModusToolbox™, visit <a href="https://www.infineon.com/row/public/documents/30/42/infineon-an235935-getting-started-with-psoc-edge-e8-modustoolbox-applicationnotes-en.pdf">Getting started with PSOC™ Edge E8 MCU on ModusToolbox™ software</a></li>
+</ul>
+<h2 id="required-development-tools">Required development tools<a class="headerlink" href="#required-development-tools" title="Permanent link">&para;</a></h2>
+<ul>
+<li>ModusToolbox™ software v3.9 or later<ul>
+<li>Recommended installation via <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox™ Setup tool</a></li>
+</ul>
+</li>
+<li>Visual Studio Code with the <strong>Infineon ModusToolbox™ for VS Code</strong> extension v1.14.0 or later<ul>
+<li>Install Visual Studio Code, then install the extension from the VS Code Marketplace. The extension can also install the ModusToolbox™ software for you if it is not already present</li>
+</ul>
+</li>
+<li>Edge Protect Security Suite v2.2.0 or later<ul>
+<li>Installed by <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox™ Setup tool</a> as a dependency to ModusToolbox™</li>
+</ul>
+</li>
+<li>ModusToolbox™ Programming Tools v1.9.0 or later<ul>
+<li>Installed by <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox™ Setup tool</a> as a dependency to ModusToolbox™</li>
+</ul>
+</li>
+<li>Board support package (BSP)<ul>
+<li>KIT_PSE84_EVAL_EPC2: v1.5.0 or later (available with ModusToolbox™)</li>
+</ul>
+</li>
+<li>Arm® GNU toolchain v14.2.1 (<strong>GCC_ARM</strong>)<ul>
+<li>Installed by <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox™ Setup tool</a> as a dependency to ModusToolbox™. The labs use the default <strong>GCC_ARM</strong> toolchain</li>
+</ul>
+</li>
+<li>Serial terminal emulator<ul>
+<li>Use Tera Term, PuTTY, or a similar terminal emulator</li>
+</ul>
+</li>
+<li>PSOC™ Edge E84 evaluation kit (<a href="https://www.infineon.com/evaluation-board/KIT-PSE84-EVAL">KIT_PSE84_EVAL</a>)</li>
+</ul>
+<h2 id="hardware-setup">Hardware setup<a class="headerlink" href="#hardware-setup" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Set the <strong>BOOT SW</strong> (SW6) to the <strong>ON</strong> (HIGH) position</li>
+<li>Set J20 and J21 to the tristate/not-connected (NC) position to disable the alternate serial interface configuration</li>
+<li>Connect the KitProg3 USB-C connector (J8) to your computer</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> For KIT_PSE84_EVAL rev. G, the BOOT SW pin is BOOT.1 (P17.6).</p>
+</blockquote>
+<p>See <a href="#appendix-b-kit_pse84_eval-details">Appendix B</a> for the location of these items on the board.</p>
+<p><img src="assets/images/hw_setup.png" alt="Hardware setup of the KIT_PSE84_EVAL" style="width:1000px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h2 id="lab-1-hello-world-and-blinky">Lab 1: Hello world and Blinky<a class="headerlink" href="#lab-1-hello-world-and-blinky" title="Permanent link">&para;</a></h2>
+<h3 id="objective">Objective<a class="headerlink" href="#objective" title="Permanent link">&para;</a></h3>
+<p>This lab shows how to implement simple UART communication by printing a <strong>Hello world</strong> message on a terminal. It also blinks an LED connected to a GPIO of the PSOC™ Edge E84 MCU. The code example uses the Peripheral driver library (PDL) and the Device Configurator included in ModusToolbox™.</p>
+<h3 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h3>
+<p>This lab demonstrates the following algorithm flow:</p>
+<ol>
+<li>Initialize the peripherals, such as the UART and the GPIO</li>
+<li>Print <strong>Hello World</strong> on the serial terminal using the UART</li>
+<li>Blink the LED through the GPIO</li>
+</ol>
+<h3 id="flow-chart">Flow chart<a class="headerlink" href="#flow-chart" title="Permanent link">&para;</a></h3>
+<p>The following flow chart shows the flow of the <strong>PSOC™ Edge MCU: Hello world</strong> project:</p>
+<p><img src="assets/images/lab1_flow_chart.png" alt="Flow chart of the Hello World project" style="width:500px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="hardware-diagram">Hardware diagram<a class="headerlink" href="#hardware-diagram" title="Permanent link">&para;</a></h3>
+<p>This lab uses the following pins of the PSOC™ Edge E84 MCU:</p>
+<ul>
+<li>UART pins:<ul>
+<li>P6_7 (UART_TX)</li>
+<li>P6_5 (UART_RX)</li>
+</ul>
+</li>
+<li>GPIO LED pin:<ul>
+<li>P16_7 (LED)</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> This lab requires the BOOT SW in the ON position. See <a href="#appendix-b-kit_pse84_eval-details">Appendix B</a> for more details.</p>
+</blockquote>
+<p><img src="assets/images/lab1_hardware_diagram.png" alt="Hardware diagram of the Hello World example" style="width:857px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="project-creation">Project creation<a class="headerlink" href="#project-creation" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Follow the VS Code steps in <a href="#appendix-a-creating-a-psoc-edge-application-in-modustoolbox">Appendix A</a> to create a new application using the <strong>PSOC™ Edge Hello World</strong> code example under the <strong>Getting Started</strong> section. Use <code>PSOC_Edge_Hello_World</code> as the application name</li>
+<li>Click <strong>Build &amp; Program</strong> in the <strong>Application</strong> tab of the <strong>ModusToolbox™ for VS Code</strong> extension to build the application and program the kit</li>
+</ol>
+<h4 id="output">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h4>
+<p>After programming completes, open a serial terminal at 115200 baud, 8-N-1, and then press the kit reset button (SW1). The terminal shows the <strong>Hello World</strong> message, and the kit LED toggles every second.</p>
+<p><img src="assets/images/lab1_terminal_output_hello_world.gif" alt="Terminal output of the Hello World program" style="width:659px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="configure-and-rename-a-pin-using-device-configurator">Configure and rename a pin using Device Configurator<a class="headerlink" href="#configure-and-rename-a-pin-using-device-configurator" title="Permanent link">&para;</a></h3>
+<p>The Device Configurator provides a graphical view of the device peripherals, and it generates macros, data structures, and initialization functions based on your selections. The BSP function <code>cybsp_init()</code> calls the generated functions to set up the clocks, pins, and internal routing. It is typically called from the <code>main()</code> function before using on-chip peripherals such as serial communication blocks and timers/counters.</p>
+<p>When you open the Device Configurator, it opens the <code>design.modus</code> file of the BSP, which holds all the BSP configuration information. This file contains the following:</p>
+<ul>
+<li>Selected device</li>
+<li>Resource parameters</li>
+<li>Constraints</li>
+</ul>
+<p>This section shows how to configure or rename a pin using the <strong>Device Configurator</strong>.</p>
+<ol>
+<li>Open <strong>Device Configurator</strong> by clicking <strong>Configure Device</strong> in the <strong>ModusToolbox™ for VS Code</strong> extension</li>
+<li>
+<p>[INFO] The Device Configurator includes the following tabs:</p>
+<ul>
+<li><strong>Peripherals</strong>: configures peripherals, including communication, digital, and system</li>
+<li><strong>Analog</strong>: configures analog modules, including the autonomous analog, which includes ADC, PTComps, autonomous controller, CTBs, and PRB, and the low-power comparators</li>
+<li><strong>Pins</strong>: configures the GPIOs, including Smart IO functionality</li>
+<li><strong>Clocks</strong>: configures the device clock tree, including all clock inputs and outputs</li>
+<li><strong>System</strong>: configures security, protection, and system settings such as debug and power modes</li>
+<li><strong>Memory</strong>: configures the memory allocation and provides a graphical view of the memory map</li>
+<li><strong>DMA</strong>: configures the DMAs of the device</li>
+</ul>
+<p>Feel free to navigate through the different tabs. The Device Configurator only generates code when you save the <code>design.modus</code> file</p>
+</li>
+<li>
+<p>Go to the <strong>Pins</strong> tab</p>
+</li>
+</ol>
+<p><img src="assets/images/lab1_device_configurator_pins_tab.png" alt="Pins tab in Device Configurator" style="width:1000px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>[INFO] On this kit, the three user LEDs are connected to <strong>Port 16, pins 5, 6, and 7</strong>, as shown in the kit schematic</li>
+</ol>
+<p><img src="assets/images/lab1_schematic_user_leds.png" alt="Connection of the user LEDs in the kit schematic" style="width:476px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>[INFO] You can uniquely identify each pin by giving it a name of your choice. These names are known as aliases. In the code, you can use aliases to refer to pins instead of explicit pin numbers</li>
+</ol>
+<p><img src="assets/images/lab1_pin_alias_device_configurator.png" alt="Pin alias in Device Configurator" style="width:515px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="6">
+<li>Rename <strong>Port 16[7]</strong> to <strong>TRAINING_LED</strong>. This lab uses this LED in the application</li>
+<li>Select <strong>File</strong> &gt; <strong>Save</strong> or press <strong>Ctrl+S</strong> to save the changes and regenerate the source files</li>
+</ol>
+<p><img src="assets/images/lab1_rename_p16_7_training_led.png" alt="Renaming P16[7] as TRAINING_LED" style="width:559px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="8">
+<li>[INFO] The changes made in the Device Configurator take effect after you save the file. Open the <code>cycfg_pins.h</code> file, which is located at <code>bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/GeneratedSource/cycfg_pins.h</code> in the application folder, and observe the pin definitions and aliases. The changes you made are reflected in the file</li>
+</ol>
+<p><img src="assets/images/lab1_cycfg_pins_generated_code.png" alt="Code generated by Device Configurator" style="width:544px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="9">
+<li>[INFO] The Device Configurator includes links to documentation. Click the link in the <strong>Parameters</strong> window to open and navigate through the GPIO documentation. Alternatively, the documentation is also available in the <a href="https://infineon.github.io/mtb-dsl-pse8xxgp/html/group__group__gpio.html">PSOC™ E8XXGP Device Support Library</a></li>
+</ol>
+<p><img src="assets/images/lab1_gpio_documentation_link.png" alt="Link to the GPIO PDL documentation" style="width:455px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<p><img src="assets/images/lab1_gpio_pdl_documentation.png" alt="GPIO PDL documentation" style="width:1000px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="10">
+<li>[INFO] In the VS Code <strong>Explorer</strong>, observe the three project folders <code>proj_cm33_ns</code>, <code>proj_cm33_s</code>, and <code>proj_cm55</code>. Each folder contains a <code>main.c</code> file with the application code of the corresponding project</li>
+<li>Open <code>proj_cm33_ns/main.c</code>. Modify the code to use the new LED alias</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> This document uses code blocks in both C and diff format. The block below is in diff format and highlights the differences in red and green. Lines in red (starting with <code>-</code>) are removed and lines in green (starting with <code>+</code>) are added. Do not copy the <code>+</code> and <code>-</code> symbols into the code.</p>
+</blockquote>
+<ol start="12">
+<li>Inside the infinite <code>for</code> loop, replace <code>CYBSP_USER_LED1_PORT</code> with <code>TRAINING_LED_PORT</code> and <code>CYBSP_USER_LED1_PIN</code> with <code>TRAINING_LED_PIN</code></li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    for(;;)
+<span class="w"> </span>    {
+<span class="gd">-        Cy_GPIO_Inv(CYBSP_USER_LED1_PORT, CYBSP_USER_LED1_PIN);</span>
+<span class="gi">+        Cy_GPIO_Inv(TRAINING_LED_PORT, TRAINING_LED_PIN);</span>
+<span class="w"> </span>        Cy_SysLib_Delay(BLINKY_LED_DELAY_MSEC);
+<span class="w"> </span>    }
+</code></pre></div>
+<ol start="13">
+<li>Save the file</li>
+<li>Click <strong>Build &amp; Program</strong> in the <strong>ModusToolbox™ for VS Code</strong> extension to rebuild and program the kit</li>
+<li>After programming completes, open a serial terminal at 115200 baud, 8-N-1, and then reset the kit. The same application runs, and the kit LED continues to toggle every second</li>
+</ol>
+<h3 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link">&para;</a></h3>
+<p>In this lab, you created your first PSOC™ Edge E84 MCU application using ModusToolbox™, modified the code using PDL, printed a message on a terminal, and blinked an LED.</p>
+<p>This confirms that the device, the evaluation kit, and the tools work correctly.</p>
+<h2 id="lab-2-ipc-semaphores-using-pdl">Lab 2: IPC semaphores using PDL<a class="headerlink" href="#lab-2-ipc-semaphores-using-pdl" title="Permanent link">&para;</a></h2>
+<h3 id="objective_1">Objective<a class="headerlink" href="#objective_1" title="Permanent link">&para;</a></h3>
+<p>This lab shows how to use the inter-processor communication (IPC) PDL driver to implement a simple semaphore scheme with PSOC™ Edge. A semaphore manages access to a common resource, such as a UART, between the CPUs.</p>
+<p>This lab uses the Hello World example to show the step-by-step process of adding IPC semaphores, and it introduces features such as the Library Manager and the software documentation. However, ModusToolbox™ also includes the <a href="https://github.com/Infineon/mtb-example-psoc-edge-ipc-sema">mtb-example-psoc-edge-ipc-sema</a> code example, which showcases this functionality in a ready-to-use project.</p>
+<h3 id="description_1">Description<a class="headerlink" href="#description_1" title="Permanent link">&para;</a></h3>
+<p>A shared IPC semaphore coordinates access to a common resource between the two CPUs. In this example, the resource is the UART: each CPU prints a message to the computer terminal over the UART whenever you press the user button. Before printing, both CPUs try to acquire the semaphore. If the acquisition is successful, the CPU prints the message and then releases the semaphore. If another CPU holds the semaphore, the CPU keeps trying until it can acquire it.</p>
+<p>Without the semaphore to synchronize access to the UART, the messages from both CPUs overlap.</p>
+<h3 id="flow-chart_1">Flow chart<a class="headerlink" href="#flow-chart_1" title="Permanent link">&para;</a></h3>
+<p>The following flow chart shows how the code operates:</p>
+<p><img src="assets/images/lab2_flow_chart.png" alt="Flow chart of the IPC semaphore code example" style="width:505px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="hardware-diagram_1">Hardware diagram<a class="headerlink" href="#hardware-diagram_1" title="Permanent link">&para;</a></h3>
+<p>This lab uses the following pins of the PSOC™ Edge E84 MCU:</p>
+<ul>
+<li>UART pins:<ul>
+<li>P6_7 (UART_TX)</li>
+<li>P6_5 (UART_RX)</li>
+</ul>
+</li>
+<li>GPIO LED pin:<ul>
+<li>P16_7 (LED)</li>
+</ul>
+</li>
+<li>Button pin:<ul>
+<li>P8_3 (USER_BTN1)</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> This lab requires the BOOT SW in the ON position. See <a href="#appendix-b-kit_pse84_eval-details">Appendix B</a> for more details.</p>
+</blockquote>
+<p><img src="assets/images/lab2_hardware_diagram.png" alt="Hardware diagram of the IPC semaphore example" style="width:852px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="project-creation_1">Project creation<a class="headerlink" href="#project-creation_1" title="Permanent link">&para;</a></h3>
+<p>This lab uses the Hello World application from <a href="#lab-1-hello-world-and-blinky">Lab 1</a>. Alternatively, create a new Hello World application and give it a different name.</p>
+<h3 id="enabling-retarget-io-on-cm55">Enabling retarget-io on CM55<a class="headerlink" href="#enabling-retarget-io-on-cm55" title="Permanent link">&para;</a></h3>
+<p>The Hello World example uses the <strong>retarget-io</strong> library to print debug information from the CM33 project using the UART. This section shows how to use the <strong>Library Manager</strong> to do the same from the CM55 core.</p>
+<ol>
+<li>Open the <strong>Library Manager</strong> by clicking <strong>Configure Middleware</strong> in the <strong>ModusToolbox™ for VS Code</strong> extension</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The Library Manager provides a GUI to select which board support package (BSP) to use when building a ModusToolbox™ application. The tool collects a list of available and currently selected BSPs and libraries, as well as all the necessary metadata, from a web service. You can use the tool to add and remove BSPs and libraries, and to change their versions.</p>
+</blockquote>
+<ol start="2">
+<li>
+<p>[INFO] Observe that the application already includes multiple libraries for the CM33 secure, CM33 non-secure, and CM55 projects. The following libraries are worth highlighting for this lab:</p>
+<ul>
+<li><a href="https://infineon.github.io/mtb-dsl-pse8xxgp/html/index.html">mtb-dsl-pse8xxgp</a>: provides all the necessary device-specific components for software development for the PSE8xxGP family of devices, including the HAL and PDL drivers</li>
+<li><a href="https://infineon.github.io/mtb-ipc/html/index.html">mtb-ipc</a>: allows communication between multiple CPUs, or between multiple tasks operating in different domains within a single CPU</li>
+<li><a href="https://infineon.github.io/retarget-io/html/index.html">retarget-io</a>: retargets the standard input/output (STDIO) messages to a UART port</li>
+</ul>
+<p>The <strong>mtb-dsl-pse8xxgp</strong> library is included in all PSOC™ Edge examples in ModusToolbox™.</p>
+<p>This lab requires <strong>mtb-ipc</strong> in <code>proj_cm33_ns</code> and <code>proj_cm55</code> because the two cores communicate with each other. Observe that the library is enabled for both projects.</p>
+<p>On the other hand, <strong>retarget-io</strong> is enabled for <code>proj_cm33_ns</code> and not for <code>proj_cm55</code>. IPC semaphores do not require this library, but this lab moves it to <code>proj_cm55</code> to use <code>printf</code> on that core.</p>
+</li>
+<li>
+<p>In <code>proj_cm33_ns</code>, click the cross icon to remove <strong>retarget-io</strong>, because this lab does not use the library on the CM33. Then, click <strong>Add Library</strong></p>
+</li>
+</ol>
+<p><img src="assets/images/lab2_library_manager_remove_retarget_io.png" alt="Remove retarget-io from proj_cm33_ns" style="width:559px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<p><img src="assets/images/lab2_library_manager_add_library.png" alt="Add Library in Library Manager" style="width:554px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>Select <strong>proj_cm55</strong> as the <strong>Target Project</strong>, select the <strong>retarget-io</strong> checkbox, and then click <strong>OK</strong></li>
+</ol>
+<p><img src="assets/images/lab2_add_retarget_io_to_proj_cm55.png" alt="Add the retarget-io library to proj_cm55" style="width:897px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>In the main Library Manager window, observe that the <strong>retarget-io</strong> library is removed from <code>proj_cm33_ns</code> and added to <code>proj_cm55</code>, and then click <strong>Update</strong>. This step adds the library to the project</li>
+</ol>
+<p><img src="assets/images/lab2_update_libraries.png" alt="Update libraries in the project" style="width:946px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="6">
+<li>Close the Library Manager after the update completes</li>
+<li>The <code>proj_cm33_ns</code> project includes the <code>retarget_io_init.c</code> and <code>retarget_io_init.h</code> files to initialize the retarget-io library. In the VS Code <strong>Explorer</strong>, move both files from <code>proj_cm33_ns</code> to <code>proj_cm55</code> by dragging and dropping them, or by cutting and pasting them</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Move the files instead of copying them. The <code>proj_cm33_ns</code> project no longer includes the retarget-io library, so it cannot build with these files.</p>
+</blockquote>
+<ol start="8">
+<li>Open <code>proj_cm33_ns/main.c</code> and modify it to avoid using retarget-io and <code>printf</code></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> This document uses code blocks in both C and diff format. The blocks below are in diff format and highlight the differences in red and green. Lines in red (starting with <code>-</code>) are removed and lines in green (starting with <code>+</code>) are added. Do not copy the <code>+</code> and <code>-</code> symbols into the code.</p>
+</blockquote>
+<ol start="9">
+<li>Comment out the <code>retarget_io_init.h</code> header</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>#include "cybsp.h"
+<span class="gd">-#include "retarget_io_init.h"</span>
+<span class="gi">+//#include "retarget_io_init.h"</span>
+</code></pre></div>
+<ol start="10">
+<li>In the <code>main</code> function, remove the retarget-io initialization and the <code>printf</code> calls. The <code>handle_app_error()</code> function is defined in <code>retarget_io_init.h</code>, so replace it with the error handling code</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    /* Board initialization failed. Stop program execution. */
+<span class="w"> </span>    if (CY_RSLT_SUCCESS != result)
+<span class="w"> </span>    {
+<span class="gd">-        handle_app_error();</span>
+<span class="gi">+        /* Disable all interrupts. */</span>
+<span class="gi">+        __disable_irq();</span>
+<span class="gi">+</span>
+<span class="gi">+        CY_ASSERT(0);</span>
+<span class="gi">+</span>
+<span class="gi">+        /* Infinite loop */</span>
+<span class="gi">+        while(true);</span>
+<span class="w"> </span>    }
+
+<span class="w"> </span>    /* Enable global interrupts */
+<span class="w"> </span>    __enable_irq();
+
+<span class="gd">-    /* Initialize retarget-io middleware */</span>
+<span class="gd">-    init_retarget_io();</span>
+<span class="gd">-</span>
+<span class="gd">-    /* \x1b[2J\x1b[;H - ANSI ESC sequence for clear screen. */</span>
+<span class="gd">-    printf("\x1b[2J\x1b[;H");</span>
+<span class="gd">-</span>
+<span class="gd">-    printf("****************** "</span>
+<span class="gd">-           "PSOC Edge MCU: Hello world "</span>
+<span class="gd">-           "****************** \r\n\n");</span>
+<span class="gd">-</span>
+<span class="gd">-    printf("Hello World!\r\n\n");</span>
+<span class="gd">-    printf("For more projects, "</span>
+<span class="gd">-           "visit our code examples repositories:\r\n\n");</span>
+<span class="gd">-</span>
+<span class="gd">-    printf("https://github.com/Infineon/"</span>
+<span class="gd">-           "Code-Examples-for-ModusToolbox-Software\r\n\n");</span>
+<span class="gi">+    /**** retarget-io initialization and printf removed ****/</span>
+
+<span class="w"> </span>    /* Enable CM55. */
+</code></pre></div>
+<ol start="11">
+<li>Open <code>proj_cm55/main.c</code>. Include the <code>retarget_io_init.h</code> header, initialize retarget-io, and use <code>printf</code> to display a message</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>#include "cybsp.h"
+<span class="gi">+#include "retarget_io_init.h"</span>
+</code></pre></div>
+<ol start="12">
+<li>In the <code>main</code> function, replace the error handling code with the <code>handle_app_error()</code> function, initialize retarget-io, and print the messages</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    /* Board init failed. Stop program execution. */
+<span class="w"> </span>    if (CY_RSLT_SUCCESS != result)
+<span class="w"> </span>    {
+<span class="gd">-        /* Disable all interrupts. */</span>
+<span class="gd">-        __disable_irq();</span>
+<span class="gd">-</span>
+<span class="gd">-        CY_ASSERT(0);</span>
+<span class="gd">-</span>
+<span class="gd">-        /* Infinite loop */</span>
+<span class="gd">-        while(true);</span>
+<span class="gi">+        handle_app_error();</span>
+<span class="w"> </span>    }
+
+<span class="w"> </span>    /* Enable global interrupts. */
+<span class="w"> </span>    __enable_irq();
+
+<span class="gi">+    init_retarget_io();</span>
+<span class="gi">+</span>
+<span class="gi">+    /* \x1b[2J\x1b[;H - ANSI ESC sequence for clear screen */</span>
+<span class="gi">+    printf("\x1b[2J\x1b[;H");</span>
+<span class="gi">+    printf("**********  PSOC Edge MCU: IPC Semaphore Example  ********** \r\n");</span>
+<span class="gi">+    printf("CM55 initialization \r\n\n");</span>
+<span class="gi">+</span>
+<span class="gi">+    /* Wait for UART traffic to stop */</span>
+<span class="gi">+    while(!(Cy_SCB_UART_IsTxComplete(CYBSP_DEBUG_UART_HW))) {}</span>
+<span class="gi">+</span>
+<span class="w"> </span>    /* Put the CPU to Deep Sleep. */
+</code></pre></div>
+<ol start="13">
+<li>Click <strong>Build &amp; Program</strong> in the <strong>ModusToolbox™ for VS Code</strong> extension to build the application and program the kit</li>
+</ol>
+<h4 id="output_1">Output<a class="headerlink" href="#output_1" title="Permanent link">&para;</a></h4>
+<p>After programming completes, open a serial terminal at 115200 baud, 8-N-1, and then press the kit reset button.</p>
+<p>Observe that the CM55 CPU prints the welcome message, while the CM33 CPU still toggles the LED every second.</p>
+<p><img src="assets/images/lab2_terminal_output_retarget_io_cm55.gif" alt="Terminal output after using retarget-io on the CM55" style="width:563px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="implementing-the-gpio-button-and-printing-messages-using-both-cpus">Implementing the GPIO button and printing messages using both CPUs<a class="headerlink" href="#implementing-the-gpio-button-and-printing-messages-using-both-cpus" title="Permanent link">&para;</a></h3>
+<p>In the previous section, you moved the retarget-io library to the CM55, but the CM33 can still use the same UART. In this section, you send UART messages from both CPUs when you press a button on the kit.</p>
+<ol>
+<li>Open the <strong>Device Configurator</strong> by clicking <strong>Configure Device</strong> in the <strong>ModusToolbox™ for VS Code</strong> extension</li>
+<li>Go to the <strong>Pins</strong> tab</li>
+<li>On the PSOC™ Edge evaluation kit, the user buttons are connected to <strong>P8.3</strong> and <strong>P8.7</strong>, as shown in the kit schematic</li>
+</ol>
+<p><img src="assets/images/lab2_schematic_user_buttons.png" alt="Connection of the user buttons in the kit schematic" style="width:480px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>This lab uses USER_BTN1, which is connected to P8.3, to print messages in the application</li>
+<li>Rename <strong>Port 8[3]</strong> to <strong>TRAINING_BUTTON</strong></li>
+<li>Select <strong>File</strong> &gt; <strong>Save</strong> or press <strong>Ctrl+S</strong> to save <code>design.modus</code> and regenerate the source files</li>
+</ol>
+<p><img src="assets/images/lab2_rename_p8_3_training_button.png" alt="Renaming P8[3] as TRAINING_BUTTON" style="width:492px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="7">
+<li>Open <code>proj_cm33_ns/main.c</code>, and replace the infinite <code>for</code> loop with code that uses the new button alias to print a message to the terminal</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The CM33 project uses a UART PDL function because it does not include retarget-io. The PDL functions for the GPIO and the UART are available in the <a href="https://infineon.github.io/mtb-dsl-pse8xxgp/html/index.html">mtb-dsl-pse8xxgp</a> library.</p>
+<p><strong>Note:</strong> The code below is C and can be copied and pasted into the application.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="k">for</span><span class="p">(;;)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_GPIO_Read</span><span class="p">(</span><span class="n">TRAINING_BUTTON_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">TRAINING_BUTTON_PIN</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="n">Cy_SCB_UART_PutString</span><span class="p">(</span><span class="n">CYBSP_DEBUG_UART_HW</span><span class="p">,</span><span class="w"> </span><span class="s">"Message sent from CM33 </span><span class="se">\r\n</span><span class="s">"</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+</code></pre></div>
+<ol start="8">
+<li>Open <code>proj_cm55/main.c</code>, and replace the infinite <code>for</code> loop at the end of the <code>main</code> function with a similar functionality</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The CM55 project uses <code>printf</code> because it includes retarget-io.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(;;)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_GPIO_Read</span><span class="p">(</span><span class="n">TRAINING_BUTTON_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">TRAINING_BUTTON_PIN</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="n">printf</span><span class="p">(</span><span class="s">"Message sent from CM55 </span><span class="se">\r\n</span><span class="s">"</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+</code></pre></div>
+<ol start="9">
+<li>Save the files, and then click <strong>Build &amp; Program</strong> to rebuild the application and program the kit</li>
+</ol>
+<h4 id="output_2">Output<a class="headerlink" href="#output_2" title="Permanent link">&para;</a></h4>
+<p>After programming completes, open a serial terminal at 115200 baud, 8-N-1, and then press the kit reset button.</p>
+<p>Press USER_BTN1 on the kit, and observe that both CPUs attempt to send messages to the terminal. The output is incorrect because no semaphore synchronizes access to the UART.</p>
+<p><img src="assets/images/lab2_terminal_output_without_semaphore.gif" alt="Terminal output of messages sent from both CPUs without semaphores" style="width:659px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="using-an-ipc-semaphore-to-synchronize-access-to-the-uart">Using an IPC semaphore to synchronize access to the UART<a class="headerlink" href="#using-an-ipc-semaphore-to-synchronize-access-to-the-uart" title="Permanent link">&para;</a></h3>
+<p>You observed that both CPUs can access the UART concurrently. However, this causes problems when both cores write at the same time without synchronization.</p>
+<p>In this section, you use an IPC semaphore to synchronize the access.</p>
+<ol>
+<li>In the VS Code <strong>Explorer</strong>, create a folder named <code>shared</code> at the top level of the application, and then create a folder named <code>include</code> inside the <code>shared</code> folder. This folder is used to share parameters between projects</li>
+<li>Create a file named <code>ipc_def.h</code> in the <code>shared/include</code> folder, and then add the following code to it</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cp">#ifndef IPC_DEF_H</span>
+<span class="cp">#define IPC_DEF_H</span>
+
+<span class="cm">/* IPC Channel to use */</span>
+<span class="cp">#define IPC_CHANNEL_NUM 8U</span>
+
+<span class="cm">/* Semaphore number to be used in this example. Semaphores 0-15 are reserved</span>
+<span class="cm">   for system use. */</span>
+<span class="cp">#define MAX_SEMA_NUM 32U</span>
+<span class="cp">#define MY_SEMA_NUM 16U</span>
+
+<span class="cm">/* Delay to allow other core to acquire the semaphore */</span>
+<span class="cp">#define SEMA_DELAY 10U</span>
+
+<span class="cp">#endif </span><span class="cm">/* IPC_DEF_H */</span>
+</code></pre></div>
+<ol start="3">
+<li>Add the <code>shared/include</code> path to <code>proj_cm33_ns/Makefile</code> and <code>proj_cm55/Makefile</code></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> You must update the Makefile of both projects because both projects access <code>ipc_def.h</code>.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="w"> </span># Like SOURCES, but for include directories. Value should be paths to
+<span class="w"> </span># directories (without a leading -I).
+<span class="gd">-INCLUDES+=</span>
+<span class="gi">+INCLUDES+=../shared/include</span>
+</code></pre></div>
+<ol start="4">
+<li>Open <code>proj_cm33_ns/main.c</code>, and add the <code>ipc_def.h</code> header and the declaration of the semaphore variable</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The semaphore variable is declared in a shared memory region because both CPUs must access it.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>#include "cybsp.h"
+<span class="w"> </span>//#include "retarget_io_init.h"
+<span class="gi">+#include "ipc_def.h"</span>
+<span class="gi">+</span>
+<span class="gi">+/*******************************************************************************</span>
+<span class="gi">+* Global variables</span>
+<span class="gi">+*******************************************************************************/</span>
+<span class="gi">+CY_SECTION_SHAREDMEM uint32_t sema_data[CY_IPC_SEMA_COUNT / CY_IPC_SEMA_PER_WORD];</span>
+
+<span class="w"> </span>/*******************************************************************************
+<span class="w"> </span>* Macros
+</code></pre></div>
+<ol start="5">
+<li>In the <code>main</code> function, add the code to initialize the semaphore</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    cy_rslt_t result = CY_RSLT_SUCCESS;
+<span class="gi">+    cy_en_ipcsema_status_t ipc_status;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    /**** retarget-io initialization and printf removed ****/
+
+<span class="gi">+    ipc_status = Cy_IPC_Sema_Init(IPC_CHANNEL_NUM, CY_IPC_SEMA_COUNT, sema_data);</span>
+<span class="gi">+</span>
+<span class="gi">+    if (CY_IPC_SEMA_SUCCESS != ipc_status)</span>
+<span class="gi">+    {</span>
+<span class="gi">+        /* Disable all interrupts. */</span>
+<span class="gi">+        __disable_irq();</span>
+<span class="gi">+</span>
+<span class="gi">+        CY_ASSERT(0);</span>
+<span class="gi">+</span>
+<span class="gi">+        /* Infinite loop */</span>
+<span class="gi">+        while(true);</span>
+<span class="gi">+    }</span>
+<span class="gi">+</span>
+<span class="w"> </span>    /* Enable CM55. */
+<span class="w"> </span>    /* CM55_APP_BOOT_ADDR must be updated if CM55 memory layout is changed.*/
+<span class="w"> </span>    Cy_SysEnableCM55(MXCM55, CM55_APP_BOOT_ADDR, CM55_BOOT_WAIT_TIME_USEC);
+<span class="gi">+</span>
+<span class="gi">+    Cy_SysLib_Delay(SEMA_DELAY);</span>
+</code></pre></div>
+<ol start="6">
+<li>Replace the infinite <code>for</code> loop with the following code to synchronize the access to the UART</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="k">for</span><span class="p">(;;)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_GPIO_Read</span><span class="p">(</span><span class="n">TRAINING_BUTTON_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">TRAINING_BUTTON_PIN</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="cm">/* Acquire semaphore */</span>
+<span class="w">            </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_IPC_Sema_Set</span><span class="p">(</span><span class="n">MY_SEMA_NUM</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CY_IPC_SEMA_SUCCESS</span><span class="p">)</span>
+<span class="w">                </span><span class="p">;</span>
+
+<span class="w">            </span><span class="n">Cy_SCB_UART_PutString</span><span class="p">(</span><span class="n">CYBSP_DEBUG_UART_HW</span><span class="p">,</span><span class="w"> </span><span class="s">"Message sent from CM33 </span><span class="se">\r\n</span><span class="s">"</span><span class="p">);</span>
+
+<span class="w">            </span><span class="k">while</span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">Cy_SCB_UART_IsTxComplete</span><span class="p">(</span><span class="n">CYBSP_DEBUG_UART_HW</span><span class="p">)))</span><span class="w"> </span><span class="p">{}</span>
+
+<span class="w">            </span><span class="cm">/* Release semaphore */</span>
+<span class="w">            </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_IPC_Sema_Clear</span><span class="p">(</span><span class="n">MY_SEMA_NUM</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CY_IPC_SEMA_SUCCESS</span><span class="p">)</span>
+<span class="w">                </span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+</code></pre></div>
+<ol start="7">
+<li>Open <code>proj_cm55/main.c</code>, and add the <code>ipc_def.h</code> header and the code to initialize the semaphore</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The CM55 does not declare the <code>sema_data</code> variable because the CM33 allocates and initializes the semaphore array in the shared memory.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>#include "cybsp.h"
+<span class="w"> </span>#include "retarget_io_init.h"
+<span class="gi">+#include "ipc_def.h"</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    cy_rslt_t result;
+<span class="gi">+    cy_en_ipcsema_status_t ipc_status;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="w"> </span>    /* Enable global interrupts. */
+<span class="w"> </span>    __enable_irq();
+
+<span class="gi">+    ipc_status = Cy_IPC_Sema_Init(IPC_CHANNEL_NUM, 0UL, NULL);</span>
+<span class="gi">+</span>
+<span class="gi">+    if(ipc_status != CY_IPC_SEMA_SUCCESS)</span>
+<span class="gi">+    {</span>
+<span class="gi">+        handle_app_error();</span>
+<span class="gi">+    }</span>
+<span class="gi">+</span>
+<span class="w"> </span>    init_retarget_io();
+</code></pre></div>
+<ol start="8">
+<li>Replace the infinite <code>for</code> loop with the following code to use the semaphore to synchronize the access to the UART</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(;;)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_GPIO_Read</span><span class="p">(</span><span class="n">TRAINING_BUTTON_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">TRAINING_BUTTON_PIN</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="cm">/* Acquire semaphore */</span>
+<span class="w">            </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_IPC_Sema_Set</span><span class="p">(</span><span class="n">MY_SEMA_NUM</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CY_IPC_SEMA_SUCCESS</span><span class="p">)</span>
+<span class="w">                </span><span class="p">;</span>
+
+<span class="w">            </span><span class="n">printf</span><span class="p">(</span><span class="s">"Message sent from CM55 </span><span class="se">\r\n</span><span class="s">"</span><span class="p">);</span>
+
+<span class="w">            </span><span class="k">while</span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">Cy_SCB_UART_IsTxComplete</span><span class="p">(</span><span class="n">CYBSP_DEBUG_UART_HW</span><span class="p">)))</span><span class="w"> </span><span class="p">{}</span>
+
+<span class="w">            </span><span class="cm">/* Release semaphore */</span>
+<span class="w">            </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_IPC_Sema_Clear</span><span class="p">(</span><span class="n">MY_SEMA_NUM</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CY_IPC_SEMA_SUCCESS</span><span class="p">)</span>
+<span class="w">                </span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+</code></pre></div>
+<ol start="9">
+<li>Save the files, and then click <strong>Build &amp; Program</strong> to rebuild the application and program the kit</li>
+</ol>
+<h4 id="output_3">Output<a class="headerlink" href="#output_3" title="Permanent link">&para;</a></h4>
+<p>After programming completes, open a serial terminal at 115200 baud, 8-N-1, and then press the kit reset button.</p>
+<p>Press USER_BTN1 on the kit, and observe that both CPUs send messages to the terminal. Because the IPC semaphore synchronizes the access, both cores print the complete message.</p>
+<p><img src="assets/images/lab2_terminal_output_with_semaphore.gif" alt="Terminal output of messages sent from both CPUs using IPC semaphores" style="width:659px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="conclusion_1">Conclusion<a class="headerlink" href="#conclusion_1" title="Permanent link">&para;</a></h3>
+<p>In this lab, you used the Library Manager to add and remove libraries on both CPUs, implemented code to access a shared resource, and synchronized the access with an IPC semaphore.</p>
+<p>This demonstrates the effectiveness of IPC for coordinating access between processors. IPC can also be used to exchange messages between them.</p>
+<h2 id="appendix-a-creating-a-psoc-edge-application-in-modustoolbox">Appendix A: Creating a PSOC™ Edge application in ModusToolbox™<a class="headerlink" href="#appendix-a-creating-a-psoc-edge-application-in-modustoolbox" title="Permanent link">&para;</a></h2>
+<p>The following steps show how to create a new project for PSOC™ Edge in ModusToolbox™, using either Visual Studio Code (VS Code) or the command-line interface (CLI).</p>
+<h3 id="creating-an-application-using-vs-code">Creating an application using VS Code<a class="headerlink" href="#creating-an-application-using-vs-code" title="Permanent link">&para;</a></h3>
+<p>This appendix shows a quick workflow to create and open a new PSOC™ Edge "Hello World" application using ModusToolbox™ and Visual Studio Code.</p>
+<ol>
+<li>Open <strong>ModusToolbox™ Dashboard</strong>. Select <strong>Microsoft Visual Studio Code</strong> as the target IDE, and then launch <strong>Project Creator</strong></li>
+</ol>
+<p>If you have not installed ModusToolbox™ or Visual Studio Code, see the <a href="#required-development-tools">Required development tools</a> section.</p>
+<p><img src="assets/images/appa_image_mtb_dashboard.png" alt="ModusToolbox™ Dashboard" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="2">
+<li>Choose the PSOC™ Edge BSP that matches your kit. This training uses the <strong>KIT_PSE84_EVAL_EPC2</strong> BSP. Click <strong>Next</strong></li>
+</ol>
+<p><img src="assets/images/appa_image_project_creator_bsp.png" alt="Project Creator start screen" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>Set the <strong>Application(s) Root Path</strong> for your project, make sure <strong>Target IDE</strong> is set to <strong>Microsoft Visual Studio Code</strong>, and then select <strong>PSOC™ Edge Hello World</strong> under the <strong>Getting Started</strong> section</li>
+</ol>
+<p>Optionally, rename the project, and then click <strong>Create</strong></p>
+<blockquote>
+<p><strong>Note:</strong> Windows has a 260-character path length limit. A long workspace path and/or a long project name may cause build issues when creating some applications.</p>
+</blockquote>
+<p><img src="assets/images/appa_image_project_creator_template.png" alt="Project Creator target and template selection" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>After project generation completes, open the generated workspace in Visual Studio Code by opening the <code>.code-workspace</code> file created in the project folder</li>
+</ol>
+<p><img src="assets/images/appa_image_vscode_open_workspace.png" alt="Open generated project in VS Code" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>The project is imported, and all the files are visible in Visual Studio Code. Use the <strong>ModusToolbox™ for VS Code extension</strong> to build and program the project</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> The <strong>ModusToolbox™ for VS Code extension</strong> might show some warnings. Click the corresponding buttons to fix the configuration issues.</p>
+</blockquote>
+<p><img src="assets/images/appa_image_vscode_project_loaded.png" alt="Verify project in VS Code" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="creating-an-application-using-the-cli">Creating an application using the CLI<a class="headerlink" href="#creating-an-application-using-the-cli" title="Permanent link">&para;</a></h3>
+<p>ModusToolbox™ also includes a <code>project-creator-cli</code> tool so you can create applications without a GUI, or automate project creation in scripts.</p>
+<blockquote>
+<p><strong>Note:</strong> On Windows, run CLI commands from the <strong>modus-shell</strong> (Cygwin) terminal included with the ModusToolbox™ installation, instead of a standard Windows command-line application. This shell provides access to all ModusToolbox™ tools. On Linux and macOS, you can use any terminal application.</p>
+</blockquote>
+<ol>
+<li>
+<p>Open a modus-shell (Windows) or terminal (Linux/macOS) window, and navigate to the folder where you want to create the application</p>
+</li>
+<li>
+<p>Run the following command to list the available code examples for the <strong>KIT_PSE84_EVAL_EPC2</strong> BSP:</p>
+</li>
+</ol>
+<div class="highlight"><pre><span></span><code>project-creator-cli<span class="w"> </span>--list-apps<span class="w"> </span>KIT_PSE84_EVAL_EPC2
+</code></pre></div>
+<ol start="3">
+<li>Run the following command to create the <strong>PSOC™ Edge Hello World</strong> application:</li>
+</ol>
+<div class="highlight"><pre><span></span><code>project-creator-cli<span class="w"> </span>--board-id<span class="w"> </span>KIT_PSE84_EVAL_EPC2<span class="w"> </span>--app-id<span class="w"> </span>mtb-example-psoc-edge-hello-world<span class="w"> </span>--user-app-name<span class="w"> </span>PSOC_Edge_Hello_World
+</code></pre></div>
+<ol start="4">
+<li>You can build, program, and open other ModusToolbox™ tools directly from the modus-shell or terminal, for example <code>make build</code>, <code>make program</code>, <code>make device-configurator</code>, <code>make library-manager</code>, and so on</li>
+</ol>
+<p>Visit the <a href="https://www.infineon.com/modustoolboxuserguide">ModusToolbox™ user guide</a> for more information.</p>
+<h2 id="appendix-b-kit_pse84_eval-details">Appendix B: KIT_PSE84_EVAL details<a class="headerlink" href="#appendix-b-kit_pse84_eval-details" title="Permanent link">&para;</a></h2>
+<p><img src="assets/images/appb_image_board_overview.png" alt="KIT_PSE84_EVAL board overview" style="width:760px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">No.</th>
+<th>Item</th>
+<th style="text-align: right;">No.</th>
+<th>Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>Baseboard power LED (D1)</td>
+<td style="text-align: right;">26</td>
+<td>3-axis magnetometer (U4)</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>KitProg3 program/debug USB-C connector (J8)</td>
+<td style="text-align: right;">27</td>
+<td>Raspberry Pi-compatible display capacitive touch connector (J41)**</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>PSOC™ 5LP-based KitProg3 programmer and debugger (CY8C5868LTI-LP039, U2)</td>
+<td style="text-align: right;">28</td>
+<td>Linear potentiometer (R34)</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>Reset button (SW1)</td>
+<td style="text-align: right;">29</td>
+<td>Analog microphones (IM73A135V01XTSA1, U36 and U37)**</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>KitProg3 status LED (D2)</td>
+<td style="text-align: right;">30</td>
+<td>User LEDs (D3, D4, D5)</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>PSOC™ Edge E84 MCU ETM/JTAG debug and trace header (J15)</td>
+<td style="text-align: right;">31</td>
+<td>Thermistor (TH1)</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>PSOC™ Edge E84 MCU 10-pin SWD/JTAG program and debug header (J16)</td>
+<td style="text-align: right;">32</td>
+<td>CAPSENSE™ buttons and slider (CSB1, CSB2, CSS1)</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>Alternative serial interface configuration headers (J20, J21)</td>
+<td style="text-align: right;">33</td>
+<td>BOOT configuration switch (SW6)</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>PSOC™ Edge E84 MCU USB host Type-A connector (J27)</td>
+<td style="text-align: right;">34</td>
+<td>Proximity sense connector (J19)</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>USB-C power delivery (PD) fault LED (D6)</td>
+<td style="text-align: right;">35</td>
+<td>I/O headers compatible with Arduino UNO R3 (J2, J3, J4)</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>Custom display capacitive touch panel connector (J37)**</td>
+<td style="text-align: right;">36</td>
+<td>Alternative serial interface I/O header (J14)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>PSOC™ Edge E84 MCU USB-C connector (J30)</td>
+<td style="text-align: right;">37</td>
+<td>Power header compatible with Arduino UNO R3 (J1)</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>External power supply VIN connector (J31)</td>
+<td style="text-align: right;">38</td>
+<td>PSOC™ Edge E84 MCU expansion I/O headers (J6, J7, J40)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>PSOC™ Edge E84 MCU user buttons (SW2, SW4)</td>
+<td style="text-align: right;">39</td>
+<td>MicroSD card holder (J35)**</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>M.2 (B-key) memory interface connector (J29)</td>
+<td style="text-align: right;">40</td>
+<td>Infineon's Shield2Go interface headers (J10, J12)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td>128 Mbit Octal-SPI HYPERRAM™ (S70KS1283GABHI020, U12)***</td>
+<td style="text-align: right;">41</td>
+<td>PDM microphones (IM72D128V01XTMA1, U7 and U8)**</td>
+</tr>
+<tr>
+<td style="text-align: right;">17</td>
+<td>Processor System on module (SoM) 260-pin SODIMM connector (J28)</td>
+<td style="text-align: right;">42</td>
+<td>mikroBUS compatible headers by Mikroelektronika (J9, J17)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td>CYW55513 tri-band (Wi-Fi &amp; Bluetooth®) combo radio (U3) section</td>
+<td style="text-align: right;">43</td>
+<td>Extended I2S header (J11)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">19</td>
+<td>Processor System on module (SoM) power LED (D3)</td>
+<td style="text-align: right;">44</td>
+<td>6-axis accelerometer and gyroscope IMU (U5)</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td>1-Gb Octal-SPI NOR flash (S28HS01GTGZBH1030, U10)***</td>
+<td style="text-align: right;">45</td>
+<td>M.2 (E-key) radio interface connector (J13)</td>
+</tr>
+<tr>
+<td style="text-align: right;">21</td>
+<td>128-Mb Quad-SPI NOR flash (S25FS128SAGMFB100, U11)</td>
+<td style="text-align: right;">46</td>
+<td>PSOC™ Edge E84 MCU power selection/monitoring headers (J18, J22, J23, J24, J25, J26)</td>
+</tr>
+<tr>
+<td style="text-align: right;">22</td>
+<td>MIPI-DSI custom display connector (J38)**</td>
+<td style="text-align: right;">47</td>
+<td>Headphone connector (J34)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">23</td>
+<td>PSOC™ Edge E84 MCU (PSE846GPS2DBZC4A, U1)</td>
+<td style="text-align: right;">48</td>
+<td>Speaker (ACC6)</td>
+</tr>
+<tr>
+<td style="text-align: right;">24</td>
+<td>PSOC™ 4000T CAPSENSE™ Co-processor (U9)***</td>
+<td style="text-align: right;">49</td>
+<td>RJ45 Ethernet MagJack connector (J5)*</td>
+</tr>
+<tr>
+<td style="text-align: right;">25</td>
+<td>Raspberry Pi-compatible MIPI-DSI display connector (J39)**</td>
+<td style="text-align: right;">50</td>
+<td>KitProg3 programming mode selection button (SW3)</td>
+</tr>
+</tbody>
+</table>
+<p>*Footprint only, not populated on the board</p>
+<p>**Component at the bottom side of the Baseboard</p>
+<p>***Component at the bottom side of the SoM</p>
+<h2 id="revision-history">Revision history<a class="headerlink" href="#revision-history" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Document revision</th>
+<th>Date</th>
+<th>Description of changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>**</td>
+<td>2026-03-15</td>
+<td>Initial release</td>
+</tr>
+<tr>
+<td>*A</td>
+<td>2026-05-07</td>
+<td>Updated format after ECN</td>
+</tr>
+<tr>
+<td>*B</td>
+<td>2026-11-18</td>
+<td>Converted the manual to Markdown and HTML, migrated the instructions from the Eclipse IDE to Visual Studio Code, updated the tool versions and the BSP to v1.5.0, and updated the Lab_Source files for the new BSP</td>
+</tr>
+</tbody>
+</table>
+<h2 id="disclaimer">Disclaimer<a class="headerlink" href="#disclaimer" title="Permanent link">&para;</a></h2>
+<p>All referenced product or service names and trademarks are the property of their respective owners.</p>
+<p>The Bluetooth&reg; word mark and logos are registered trademarks owned by Bluetooth SIG, Inc., and any use of such marks by Infineon is under license.</p>
+<p>PSOC&trade;, formerly known as PSoC&trade;, is a trademark of Infineon Technologies. Any references to PSoC&trade; in this document or others shall be deemed to refer to PSOC&trade;.</p>
+<hr />
+<p>© Cypress Semiconductor Corporation, 2023-2026. This document is the property of Cypress Semiconductor Corporation, an Infineon Technologies company, and its affiliates ("Cypress").  This document, including any software or firmware included or referenced in this document ("Software"), is owned by Cypress under the intellectual property laws and treaties of the United States and other countries worldwide.  Cypress reserves all rights under such laws and treaties and does not, except as specifically stated in this paragraph, grant any license under its patents, copyrights, trademarks, or other intellectual property rights.  If the Software is not accompanied by a license agreement and you do not otherwise have a written agreement with Cypress governing the use of the Software, then Cypress hereby grants you a personal, non-exclusive, nontransferable license (without the right to sublicense) (1) under its copyright rights in the Software (a) for Software provided in source code form, to modify and reproduce the Software solely for use with Cypress hardware products, only internally within your organization, and (b) to distribute the Software in binary code form externally to end users (either directly or indirectly through resellers and distributors), solely for use on Cypress hardware product units, and (2) under those claims of Cypress's patents that are infringed by the Software (as provided by Cypress, unmodified) to make, use, distribute, and import the Software solely for use with Cypress hardware products.  Any other use, reproduction, modification, translation, or compilation of the Software is prohibited.
+<br>
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, CYPRESS MAKES NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, WITH REGARD TO THIS DOCUMENT OR ANY SOFTWARE OR ACCOMPANYING HARDWARE, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.  No computing device can be absolutely secure.  Therefore, despite security measures implemented in Cypress hardware or software products, Cypress shall have no liability arising out of any security breach, such as unauthorized access to or use of a Cypress product. CYPRESS DOES NOT REPRESENT, WARRANT, OR GUARANTEE THAT CYPRESS PRODUCTS, OR SYSTEMS CREATED USING CYPRESS PRODUCTS, WILL BE FREE FROM CORRUPTION, ATTACK, VIRUSES, INTERFERENCE, HACKING, DATA LOSS OR THEFT, OR OTHER SECURITY INTRUSION (collectively, "Security Breach").  Cypress disclaims any liability relating to any Security Breach, and you shall and hereby do release Cypress from any claim, damage, or other liability arising from any Security Breach.  In addition, the products described in these materials may contain design defects or errors known as errata which may cause the product to deviate from published specifications. To the extent permitted by applicable law, Cypress reserves the right to make changes to this document without further notice. Cypress does not assume any liability arising out of the application or use of any product or circuit described in this document. Any information provided in this document, including any sample design information or programming code, is provided only for reference purposes.  It is the responsibility of the user of this document to properly design, program, and test the functionality and safety of any application made of this information and any resulting product.  "High-Risk Device" means any device or system whose failure could cause personal injury, death, or property damage.  Examples of High-Risk Devices are weapons, nuclear installations, surgical implants, and other medical devices.  "Critical Component" means any component of a High-Risk Device whose failure to perform can be reasonably expected to cause, directly or indirectly, the failure of the High-Risk Device, or to affect its safety or effectiveness.  Cypress is not liable, in whole or in part, and you shall and hereby do release Cypress from any claim, damage, or other liability arising from any use of a Cypress product as a Critical Component in a High-Risk Device. You shall indemnify and hold Cypress, including its affiliates, and its directors, officers, employees, agents, distributors, and assigns harmless from and against all claims, costs, damages, and expenses, arising out of any claim, including claims for product liability, personal injury or death, or property damage arising from any use of a Cypress product as a Critical Component in a High-Risk Device. Cypress products are not intended or authorized for use as a Critical Component in any High-Risk Device except to the limited extent that (i) Cypress's published data sheet for the product explicitly states Cypress has qualified the product for use in a specific High-Risk Device, or (ii) Cypress has given you advance written authorization to use the product as a Critical Component in the specific High-Risk Device and you have signed a separate indemnification agreement.
+<br>
+Cypress, the Cypress logo, and combinations thereof, ModusToolbox, PSOC, CAPSENSE, EZ-USB, F-RAM, and TRAVEO are trademarks or registered trademarks of Cypress or a subsidiary of Cypress in the United States or in other countries. For a more complete list of Cypress trademarks, visit www.infineon.com. Other names and brands may be claimed as property of their respective owners.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="index.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Home">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Home
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.top", "navigation.footer", "navigation.expand", "toc.integrate", "search.suggest", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="javascripts/collapsible.js"></script>
+      
+        <script src="javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
