@@ -11,10 +11,10 @@ Welcome to **Infineon PSOC™ DevCon EMEA 2027**.
 
 ## Tool Prerequisites
 
-1. Download [combined class pre-work](./prerequisites/PSOC_DevCon_class_prework_v3.pdf).
+1. Review the [combined class pre-work](https://luisreynosoifx.github.io/mtb-training-devcon-emea-2027/prework-html/PSOC_Devcon_EMEA27.html).
 2. Check pre-requisites for all tracks and sessions you are planning to attend.
 3. Follow instructions to install **ALL the recommended tools** before the event.
-4. Run the [pre-requisite check scripts](https://github.com/luisreynosoIFX/mtb-training-devcon-americas-2026/raw/refs/heads/main/prerequisites/prerequisites_check_v2_1.zip) to confirm installation. 
+4. Run the [pre-requisite check scripts](./prerequisites/prerequisites_check_latest.zip) to confirm installation.
 
 > [!IMPORTANT]
 > You will not be able to do any labs at the event without installing the tools.

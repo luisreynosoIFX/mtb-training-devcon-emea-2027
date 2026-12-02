@@ -1,0 +1,1335 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Hands-on course prerequisites and setup instructions">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Prework - PSOC DEVCON EMEA 2027 prework</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#psoctm-devcon-emea-2027-hands-on-course-requirements" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="PSOC DEVCON EMEA 2027 prework" class="md-header__button md-logo" aria-label="PSOC DEVCON EMEA 2027 prework" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PSOC DEVCON EMEA 2027 prework
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Prework
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="PSOC DEVCON EMEA 2027 prework" class="md-nav__button md-logo" aria-label="PSOC DEVCON EMEA 2027 prework" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    PSOC DEVCON EMEA 2027 prework
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prework
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="PSOC_Devcon_EMEA27.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prework
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#instructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instructions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contacts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#install-or-update-modustoolbox-and-mtb-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install or Update ModusToolbox and MTB tools
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Install or Update ModusToolbox and MTB tools">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#install-or-update-modustoolbox-v390" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install or Update ModusToolbox v3.9.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install-or-update-modustoolbox-packages-as-required-for-your-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install or Update ModusToolbox Packages as required for your courses
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#additional-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional tools
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Additional tools">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tools-shared-across-multiple-tracks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools shared across multiple tracks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#additional-tools-for-psoctm-multi-sense" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional tools for PSOC™ Multi-Sense
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#additional-tools-for-psoctm-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional tools for PSOC™ Control
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#additional-tools-for-psoctm-edge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional tools for PSOC™ Edge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#additional-tools-for-zephyr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional tools for Zephyr
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-your-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check your prerequisites
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Check your prerequisites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#download-and-run-the-checker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Download and run the checker
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#review-the-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Review the report
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pre-requisite-courses-to-attend-the-devcon-training" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pre-requisite courses to attend the DEVCON training
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Pre-requisite courses to attend the DEVCON training">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#psoctm-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PSOC™ Control
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#psoctm-edge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PSOC™ Edge
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="psoctm-devcon-emea-2027-hands-on-course-requirements">PSOC™ DEVCON EMEA 2027 hands-on course requirements<a class="headerlink" href="#psoctm-devcon-emea-2027-hands-on-course-requirements" title="Permanent link">&para;</a></h1>
+<h2 id="instructions">Instructions<a class="headerlink" href="#instructions" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p>Check tables of <a href="#_Install_or_Update_1">ModusToolbox™ requirements</a> and <a href="#_Additional_tools">additional tools</a>, and install ALL the tools for the courses and tracks you are attending to before the event</p>
+</li>
+<li>
+<p>Complete <a href="#_Pre-requisite_courses_to">pre-requisite courses</a> before the event</p>
+</li>
+<li>
+<p>Run <code>run-prerequisite-check.cmd</code> to check your tools, then review the report for the tracks you plan to attend. See <a href="#check-your-prerequisites">Check your prerequisites</a>.</p>
+</li>
+</ol>
+<h2 id="contacts">Contacts<a class="headerlink" href="#contacts" title="Permanent link">&para;</a></h2>
+<p>For questions or issues, contact:</p>
+<ul>
+<li>
+<p>PSOC™ Edge:</p>
+<ul>
+<li>Luis Reynoso, <a href="mailto:Luis.Reynoso@infineon.com">Luis.Reynoso@infineon.com</a></li>
+</ul>
+</li>
+<li>
+<p>PSOC™ Control:</p>
+<ul>
+<li>Jahangir Mansoori, <a href="mailto:Jahangir.Mansoori@infineon.com">Jahangir.Mansoori@infineon.com</a></li>
+</ul>
+</li>
+<li>
+<p>PSOC™ Multi-Sense:</p>
+<ul>
+<li>Kyle Reynolds, <a href="mailto:Kyle.Reynolds@infineon.com">Kyle.Reynolds@infineon.com</a></li>
+</ul>
+</li>
+<li>
+<p>Zephyr and MTB Advanced:</p>
+<ul>
+<li>Clark Jarvis, <a href="mailto:Clark.Jarvis@infineon.com">Clark.Jarvis@infineon.com</a></li>
+</ul>
+</li>
+</ul>
+<h2 id="install-or-update-modustoolbox-and-mtb-tools"><span id="_Install_or_Update_1"></span>Install or Update ModusToolbox and MTB tools<a class="headerlink" href="#install-or-update-modustoolbox-and-mtb-tools" title="Permanent link">&para;</a></h2>
+<p>Use this table to check ModusToolbox requirements for the DevCon tracks which you are participating in.</p>
+<p>✓ indicates a required tool; an empty cell indicates no requirement in the source matrix.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Version (or later)</th>
+<th style="text-align: center;">PSOC™ Control</th>
+<th style="text-align: center;">PSOC™ Edge</th>
+<th style="text-align: center;">PSOC™ Multi-Sense</th>
+<th style="text-align: center;">Gold training</th>
+<th style="text-align: center;">Zephyr</th>
+<th style="text-align: center;">ModusToolbox advanced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ModusToolbox Tools Package</td>
+<td>3.9</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Eclipse IDE for ModusToolbox</td>
+<td>2026.3.0</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox Programming Tools</td>
+<td>1.9.0</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Arm GNU Toolchain (GCC)</td>
+<td>14.2.1</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>ModusToolbox Edge Protect Security Suite</td>
+<td>2.2.0</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>DEEPCRAFT Audio Enhancement Tech Pack</td>
+<td>1.3.0</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox Audio SW Codecs Tech Pack</td>
+<td>1.0.3</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox CAPSENSE and Multi-Sense</td>
+<td>1.6</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox Motor Suite</td>
+<td>2.9</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox Power Suite</td>
+<td>1.2.0*</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox LiveMonitoring</td>
+<td>1.0.x</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>ModusToolbox Machine Learning Pack</td>
+<td>3.3.0</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>DEEPCRAFT Studio</td>
+<td>5.14.5788</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>DEEPCRAFT ModelConverter</td>
+<td>5.11.5765</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p>* The source spreadsheet states that Power Suite 1.2.0 was expected at the beginning of October 2026.</p>
+<h3 id="install-or-update-modustoolbox-v390">Install or Update ModusToolbox v3.9.0<a class="headerlink" href="#install-or-update-modustoolbox-v390" title="Permanent link">&para;</a></h3>
+<p>If the ModusToolbox Software is not installed, please download the software from the <a href="https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software">Infineon website</a> and follow the <a href="https://www.infineon.com/row/public/documents/30/68/infineon-modustoolbox-software-installation-guide-gettingstarted-en.pdf">Installation Guide</a>.</p>
+<p>If ModusToolbox is already installed, confirm the version is v3.9 or higher:</p>
+<ul>
+<li>Open ModusToolbox Setup:</li>
+</ul>
+<div class="figure-images">
+<img src="assets/images/image_002.png" alt="Open ModusToolbox Setup" style="width:749px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ul>
+<li>Verify the installed version is v3.9.0 or higher:</li>
+</ul>
+<div class="figure-images">
+<img src="assets/images/image_003.png" alt="ModusToolbox version" style="width:1149px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h3 id="install-or-update-modustoolbox-packages-as-required-for-your-courses">Install or Update ModusToolbox Packages as required for your courses<a class="headerlink" href="#install-or-update-modustoolbox-packages-as-required-for-your-courses" title="Permanent link">&para;</a></h3>
+<p>Using the table at the front of this document, install or update <strong>all</strong> of the ModusToolbox packages for your courses.</p>
+<div class="figure-images">
+<img src="assets/images/image_004.png" alt="ModusToolbox Packages for PSOC™ Edge training labs" style="width:1149px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<p><strong>Tools can also be installed from direct links:</strong></p>
+<ul>
+<li>ModusToolbox: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolbox">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolbox</a></li>
+<li>Eclipse IDE: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.mtbeclipse">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.mtbeclipse</a></li>
+<li>Programming tools: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxprogtools">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxprogtools</a></li>
+<li>Arm GNU Toolchain: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.mtbgccpackage">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.mtbgccpackage</a></li>
+<li>Edge Protect Security Suite: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxedgeprotectsecuritysuite">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxedgeprotectsecuritysuite</a></li>
+<li>DEEPCRAFT audio enhancement tech pack: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftaudioenhancementtechpack">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftaudioenhancementtechpack</a></li>
+<li>Audio SW codecs tech pack: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpackaudioswcodecs">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpackaudioswcodecs</a></li>
+<li>CAPSENSE and Multi-Sense pack: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxpackmultisense">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.modustoolboxpackmultisense</a></li>
+<li>Motor Suite: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.ifxmotorsolutions">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.ifxmotorsolutions</a></li>
+<li>Power Suite: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpowersuite">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpowersuite</a></li>
+<li>Live Monitor: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpacklivemonitor">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpacklivemonitor</a></li>
+<li>Machine learning pack: <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpackmachinelearning">https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpackmachinelearning</a></li>
+<li>DEEPCRAFT Studio: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio</a></li>
+<li>DEEPCRAFT Model Converter: <a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftmodelconverter">https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftmodelconverter</a></li>
+</ul>
+<h2 id="additional-tools"><span id="_Additional_tools"></span>Additional tools<a class="headerlink" href="#additional-tools" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Version (or later)</th>
+<th style="text-align: center;">PSOC™ Control</th>
+<th style="text-align: center;">PSOC™ Edge</th>
+<th style="text-align: center;">PSOC™ Multi-Sense</th>
+<th style="text-align: center;">Gold training</th>
+<th style="text-align: center;">Zephyr</th>
+<th style="text-align: center;">ModusToolbox advanced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Visual Studio Code</td>
+<td>1.139</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Tera Term, or other serial terminal</td>
+<td>-</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Git for Windows</td>
+<td>2.55</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Zephyr dependencies</td>
+<td>-</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>PSOC Programmer</td>
+<td>3.29.6.4838</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>J-Link Driver</td>
+<td>v9.74</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>LLVM ARM Compiler</td>
+<td>19.1.5</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Audacity</td>
+<td>v3.7.5</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>EEZ-Studio</td>
+<td>v0.29.0</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Python 3 with pypng and lz4 modules</td>
+<td>v3.12</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>pngquant</td>
+<td>v2.17.0</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>DEEPCRAFT Voice Assistant account</td>
+<td>-</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Nmap</td>
+<td>v7.98</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Wireshark</td>
+<td>v4.6.3</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>GitHub Copilot or other AI assistant</td>
+<td>-</td>
+<td style="text-align: center;">Recommended</td>
+<td style="text-align: center;">Recommended</td>
+<td style="text-align: center;">Recommended</td>
+<td style="text-align: center;">Recommended</td>
+<td style="text-align: center;">Recommended</td>
+<td style="text-align: center;">Recommended</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tools-shared-across-multiple-tracks">Tools shared across multiple tracks<a class="headerlink" href="#tools-shared-across-multiple-tracks" title="Permanent link">&para;</a></h3>
+<h4 id="install-microsoft-visual-studio-code">Install Microsoft Visual Studio Code<a class="headerlink" href="#install-microsoft-visual-studio-code" title="Permanent link">&para;</a></h4>
+<p><a href="https://code.visualstudio.com/download?_exp_download=fb315fc982">Microsoft Visual Studio Code</a> is a modern IDE that allows for extensions such as the <a href="https://marketplace.visualstudio.com/items?itemName=InfineonAG.modustoolbox-for-vscode"><strong>ModusToolbox for VS Code</strong></a> to be used to build, program, and debug embedded firmware projects for PSOC™ devices.</p>
+<p>Once installed, launch Microsoft VS Code from the Windows search bar.</p>
+<div class="figure-images">
+<img src="assets/images/image_006.png" alt="Visual Studio Code in Windows search bar" style="width:368px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<p>Once you open VS Code, click on the <strong>Extensions</strong> icon, then search for “Infineon”. Click on <strong>Infineon ModusToolbox™ for VS Code</strong>, then in the main view click the install button.</p>
+<div class="figure-images">
+<img src="assets/images/image_007.png" alt="Installing ModusToolbox™ for VS Code extension" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<p>Once installed, press <strong>ctrl+shift+p</strong> to open the command palette. Then type <strong>Infineon ModusToolbox™ for VS Code: Show Main Page</strong>. Click on the command to execute it and the extensions main page will open. An icon in the top right will be available to take you back to the extension as long as the extension is running.</p>
+<div class="figure-images">
+<img src="assets/images/image_008.png" alt="ModusToolbox™ for VS Code extension main page" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-a-serial-terminal-emulator-eg-tera-term">Install a serial terminal emulator (e.g. Tera Term)<a class="headerlink" href="#install-a-serial-terminal-emulator-eg-tera-term" title="Permanent link">&para;</a></h4>
+<p>A serial terminal will be used for some labs. <a href="https://teratermproject.github.io/index-en.html">Tera Term</a> is just one recommendation. Visual Studio Code also has an extension for a <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor">serial monitor</a>.</p>
+<h4 id="install-git-for-windows">Install Git for Windows<a class="headerlink" href="#install-git-for-windows" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>Note:</strong> Git for Windows will be installed as a <a href="#_Install_Zephyr_dependencies">Zephyr dependency</a>. It is not necessary to install it twice.</p>
+</blockquote>
+<ol>
+<li>
+<p>Download and install Git for Windows from <a href="https://git-scm.com/install/windows">https://git-scm.com/install/windows</a></p>
+</li>
+<li>
+<p>When installing, make sure Git is added to the PATH</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_009.png" alt="Add Git to PATH" style="width:639px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="3">
+<li>Confirm installation by opening a command prompt and typing <code>git --version</code>.</li>
+</ol>
+<h3 id="additional-tools-for-psoctm-multi-sense">Additional tools for PSOC™ Multi-Sense<a class="headerlink" href="#additional-tools-for-psoctm-multi-sense" title="Permanent link">&para;</a></h3>
+<h4 id="install-psoctm-programmer">Install PSOC™ Programmer<a class="headerlink" href="#install-psoctm-programmer" title="Permanent link">&para;</a></h4>
+<p><a href="https://softwaretools.infineon.com/assets/com.ifx.tb.tool.psocprogrammer">PSOC™ Programmer</a> installs tools for programming and debugging PSOC™ devices. The PSOC™ Multi-Sense track will use the <strong>Bridge Control Panel</strong>, which is installed with the PSOC™ Programmer.</p>
+<p>Once installed, the <strong>Bridge Control Panel</strong> should be accessible from the Windows search bar</p>
+<div class="figure-images">
+<img src="assets/images/image_010.png" alt="Bridge Control Panel in Windows search bar" style="width:383px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h3 id="additional-tools-for-psoctm-control">Additional tools for PSOC™ Control<a class="headerlink" href="#additional-tools-for-psoctm-control" title="Permanent link">&para;</a></h3>
+<h4 id="j-link-driver-installation">J-Link Driver installation<a class="headerlink" href="#j-link-driver-installation" title="Permanent link">&para;</a></h4>
+<p>J-Link drivers are needed to program and debug some kits, today the following kits are supported by J-Link:</p>
+<ul>
+<li>KIT_PSC3Mx_CCy, with x = [5, 6, 8] and with y = [1 or 2]</li>
+<li>KIT_PSC3M6_EVK</li>
+</ul>
+<ol>
+<li>
+<p>Go to <a href="https://www.segger.com/downloads/jlink/">https://www.segger.com/downloads/jlink/</a></p>
+</li>
+<li>
+<p>Select the latest J-Link driver version</p>
+</li>
+<li>
+<p>Pick the installer according to your operating system</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_011.png" alt="Download J-Link drivers" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="4">
+<li>
+<p>Wait until the installation is complete.</p>
+</li>
+<li>
+<p>When accepting the default installation flow provided by SEGGER, the J-link software will be added to the folder retaining the version number: <strong>JLink_V974</strong>.</p>
+</li>
+<li>
+<p>Open the environment variable window and add or edit the user variable to point to this J-Link folder:</p>
+</li>
+</ol>
+<p><strong>Variable name</strong>: MTB_JLINK_DIR</p>
+<p><strong>Variable value</strong>: C:\Program Files\SEGGER\JLink_V974 (or follow the number of the version installed)</p>
+<div class="figure-images">
+<img src="assets/images/image_012.png" alt="Add environment variable for J-Link" style="width:658px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h3 id="additional-tools-for-psoctm-edge">Additional tools for PSOC™ Edge<a class="headerlink" href="#additional-tools-for-psoctm-edge" title="Permanent link">&para;</a></h3>
+<h4 id="install-llvm-arm-compiler">Install LLVM ARM Compiler<a class="headerlink" href="#install-llvm-arm-compiler" title="Permanent link">&para;</a></h4>
+<p>The Arm® LLVM compiler is a free open-source compiler used for some PSOC Edge labs, such as voice and audio.</p>
+<ol>
+<li>Download the Arm® LLVM Compiler Embedded Toolchain v19.1.5 from the Arm® GitHub site: <a href="https://github.com/ARM-software/LLVM-embedded-toolchain-for-Arm/releases/">https://github.com/ARM-software/LLVM-embedded-toolchain-for-Arm/releases/</a></li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_013.png" alt="Download and install ARM LLVM Compiler" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="2">
+<li>
+<p>Extract the downloaded zip file into the user folder, for example <code>C:\Users\&lt;user&gt;\LLVM-ET-Arm-19.1.5-Windows-x86_64</code>.</p>
+</li>
+<li>
+<p>When using LLVM in Visual Studio Code, open the ModusToolbox extension, select the LLVM toolchain and configure the path accordingly</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_014.png" alt="Configure LLVM Compiler in VS Code" style="width:1157px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-audacity-v375-or-later">Install Audacity v3.7.5 or later<a class="headerlink" href="#install-audacity-v375-or-later" title="Permanent link">&para;</a></h4>
+<p>Audacity is a free and open source, cross-platform software for recording and editing sounds. For the audio labs it will be used for audio capture, visualizations, and analysis.</p>
+<ol>
+<li>Download and install Audacity for your OS:
+   <a href="https://www.audacityteam.org/download/">https://www.audacityteam.org/download/</a></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> When Audacity starts for the first time, you may be asked to configure or link a cloud service at audio.com. You do not need this feature.</p>
+</blockquote>
+<h4 id="install-eez-studio-v0290-or-later">Install EEZ-Studio v0.29.0 or later<a class="headerlink" href="#install-eez-studio-v0290-or-later" title="Permanent link">&para;</a></h4>
+<p>EEZ-Studio is required to create a custom UI for PSOC Edge graphics.</p>
+<ol>
+<li>
+<p>Visit <a href="https://www.envox.eu/studio/studio-introduction/">https://www.envox.eu/studio/studio-introduction/</a> and download EEZ-Studio</p>
+</li>
+<li>
+<p>After installing, confirm tool can run</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_015.png" alt="EEZ-Studio" style="width:1188px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-python-3-with-pypng-and-lz4-modules">Install Python 3 with pypng and lz4 modules<a class="headerlink" href="#install-python-3-with-pypng-and-lz4-modules" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>Note:</strong> The spreadsheet specifies Python 3.12 or later; the Word document's heading says v0.24.0. Confirm the required version with the course team.</p>
+</blockquote>
+<p>Python 3 and modules are only required for graphics labs using EEZ-Studio.</p>
+<ol>
+<li>Visit <a href="https://www.python.org/downloads/">https://www.python.org/downloads/</a> and install Python3</li>
+</ol>
+<p>Make sure Python is added to environment variables during installation.</p>
+<div class="figure-images">
+<img src="assets/images/image_016.png" alt="Adding Python to environment variables during installation" style="width:656px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="2">
+<li>After installing, open a command prompt to confirm the Python version and installation path by running:</li>
+</ol>
+<div class="highlight"><pre><span></span><code>python --version
+where python
+</code></pre></div>
+<blockquote>
+<p><strong>Note:</strong> If Python is not found in PATH, reinstall or <a href="https://docs.python.org/3/using/windows.html">troubleshoot</a>.</p>
+</blockquote>
+<ol start="3">
+<li>Install “pypng” and “lz4” Python modules. Run the following commands in a command prompt.</li>
+</ol>
+<div class="highlight"><pre><span></span><code>python -m pip install pypng==0.20220715.0
+python -m pip install lz4
+</code></pre></div>
+<ol start="4">
+<li>Confirm the “pypng” and “lz4” modules are installed with <code>pip list</code>.</li>
+</ol>
+<h4 id="install-pngquant-v2170-or-later">Install pngquant v2.17.0 or later<a class="headerlink" href="#install-pngquant-v2170-or-later" title="Permanent link">&para;</a></h4>
+<p>Pngquant is only required for graphics labs using EEZ-Studio.</p>
+<ol>
+<li>
+<p>Visit <a href="https://pngquant.org/">https://pngquant.org/</a>, download and install pngquant</p>
+</li>
+<li>
+<p>After installing, add the pngquant path to the system or user PATH</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_017.png" alt="Adding pngquant to environment variables" style="width:1048px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="3">
+<li>To confirm installation, open a command prompt and run <code>pngquant --version</code>.</li>
+</ol>
+<h4 id="create-deepcrafttm-voice-assistant-account">Create DEEPCRAFT™ Voice Assistant account<a class="headerlink" href="#create-deepcrafttm-voice-assistant-account" title="Permanent link">&para;</a></h4>
+<ol>
+<li>
+<p>Visit <a href="https://deepcraft-voice-assistant.infineon.com/welcome">https://deepcraft-voice-assistant.infineon.com/welcome</a></p>
+</li>
+<li>
+<p>Click Login and confirm you can login to the cloud tool, or create an account if necessary.</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_018.png" alt="Create DEEPCRAFT Voice Assistant account" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-nmap-v798">Install Nmap v7.98<a class="headerlink" href="#install-nmap-v798" title="Permanent link">&para;</a></h4>
+<p>Nmap is a free, open-source command-line tool used for network discovery and security auditing. We will be using Nmap for some PSOC Edge Wireless labs.</p>
+<ol>
+<li>
+<p>Download and install Nmap v7.98 (or newer) from <a href="https://nmap.org/download">https://nmap.org/download</a> (admin rights needed).</p>
+</li>
+<li>
+<p>When installing select “Register Nmap path” to add Nmap to the system path (default setting).</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_019.png" alt="Register Nmap path" style="width:499px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<ol start="3">
+<li>Confirm installation by opening a command prompt and typing <code>nmap --version</code>.</li>
+</ol>
+<h4 id="install-wireshark-v463">Install Wireshark v4.6.3<a class="headerlink" href="#install-wireshark-v463" title="Permanent link">&para;</a></h4>
+<p>Wireshark is a free computer program that captures and inspects data moving across a network. We will be using Wireshark for some PSOC Edge Wireless labs.</p>
+<ol>
+<li>
+<p>Download and install Wireshark v4.6.3 (or newer) from <a href="https://www.wireshark.org/download.html">https://www.wireshark.org/download.html</a> (admin rights needed).</p>
+</li>
+<li>
+<p>Default installation settings are OK.</p>
+</li>
+<li>
+<p>Confirm installation by opening Wireshark from your OS</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_020.png" alt="Running Wireshark" style="width:962px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-github-copilot-extension-or-other-ai-assistant">Install GitHub Copilot extension (or other AI assistant)<a class="headerlink" href="#install-github-copilot-extension-or-other-ai-assistant" title="Permanent link">&para;</a></h4>
+<p>GitHub Copilot or another AI assistant is not required for DevCon sessions, but it is highly recommended for some advanced customizations. Presenters will highlight potential advantages and tips-and-tricks using AI tools.</p>
+<h4 id="install-github-copilot-extension-for-infineon-employees">Install GitHub Copilot extension for Infineon employees<a class="headerlink" href="#install-github-copilot-extension-for-infineon-employees" title="Permanent link">&para;</a></h4>
+<ol>
+<li>
+<p>Instructions to install GitHub Copilot are available at <a href="http://goto/copilot">http://goto/copilot</a></p>
+<ol>
+<li>
+<p>Read instructions at Getting Started: <a href="https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/1798207560/2.+Copilot+-+Getting+Started">https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/1798207560/2.+Copilot+-+Getting+Started</a></p>
+</li>
+<li>
+<p>Request GitHub Copilot license: <a href="https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/2219312433/2.1+Copilot+-+Get+Access+to+Github+Copilot">https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/2219312433/2.1+Copilot+-+Get+Access+to+Github+Copilot</a></p>
+</li>
+<li>
+<p>Set up Copilot for VSCode: <a href="https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/2221394955/2.2.1+Copilot+-+VS+Code">https://confluencewikiprod.intra.infineon.com/spaces/DEVSTACK/pages/2221394955/2.2.1+Copilot+-+VS+Code</a></p>
+</li>
+</ol>
+</li>
+<li>
+<p>Confirm installation by opening a Copilot chat in VS Code (Ctrl + Shift + i)</p>
+</li>
+</ol>
+<div class="figure-images">
+<img src="assets/images/image_021.png" alt="Copilot chat in VS Code" style="width:1045px; max-width:100%; height:auto; display:block; margin:0 auto;" />
+</div>
+
+<h4 id="install-ai-assistant-for-non-infineon-employees">Install AI assistant for non-Infineon employees<a class="headerlink" href="#install-ai-assistant-for-non-infineon-employees" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Follow your organization’s guidelines for installing AI assistant tools or request a personal license.</li>
+</ol>
+<h3 id="additional-tools-for-zephyr">Additional tools for Zephyr<a class="headerlink" href="#additional-tools-for-zephyr" title="Permanent link">&para;</a></h3>
+<h4 id="install-zephyr-dependencies"><span id="_Install_Zephyr_dependencies"></span>Install Zephyr dependencies<a class="headerlink" href="#install-zephyr-dependencies" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Download prework bundle from <a href="https://github.com/luisreynosoIFX/mtb-training-devcon-americas-2026/tree/main/zephyr">https://github.com/luisreynosoIFX/mtb-training-devcon-americas-2026/tree/main/zephyr</a></li>
+</ol>
+<p>The exact destination folder doesn't matter — anywhere you can find again (e.g. Downloads or Desktop) is fine, as long as setup-zephyr-windows-deps.ps1 and gperf-dtc-windows-bundle.zip end up in the same folder after extracting.</p>
+<blockquote>
+<p><strong>Note:</strong> The ZIP file includes a README with these instructions and additional troubleshooting details.</p>
+</blockquote>
+<ol start="2">
+<li>Open a regular (non-admin) PowerShell window and navigate into that folder (wherever you extracted or cloned it), e.g.</li>
+</ol>
+<p><code>cd zephyr-windows-training-prereqs</code></p>
+<ol start="3">
+<li>Run the following command:</li>
+</ol>
+<p><code>powershell -ExecutionPolicy Bypass -File .\setup-zephyr-windows-deps.ps1</code></p>
+<p>The script downloads each tool's official vendor package, installs everything to your user profile, wires up your <strong>User</strong> PATH, and prints a pass/fail check for all 8 tools. Safe to re-run — it skips steps that are already done.</p>
+<ol start="4">
+<li>Confirm the scripts worked. The last thing the script prints is a verification table, one line per tool:</li>
+</ol>
+<p>Code listing Output from Zephyr scripts</p>
+<div class="highlight"><pre><span></span><code>==&gt; Verifying installed tools
+[OK] cmake  cmake version 4.4.2
+[OK] ninja  1.13.2
+[OK] python Python 3.12.10
+[OK] git    git version 2.55.0.windows.5
+[OK] wget   GNU Wget 1.21.4 built on mingw32.
+[OK] 7z
+[OK] gperf  GNU gperf 3.3
+[OK] dtc    Version: DTC 1.7.2
+</code></pre></div>
+<p><strong>All 8 lines showing [OK] means you're done — no further action needed.</strong></p>
+<p>If any line instead shows [MISSING], close and reopen your terminal (PATH changes only take effect in a new window) and re-run the script once — it will skip everything already installed and only retry what's missing. If a tool still shows [MISSING] after that, see the Troubleshooting section in the README included in the ZIP file.</p>
+<h2 id="check-your-prerequisites">Check your prerequisites<a class="headerlink" href="#check-your-prerequisites" title="Permanent link">&para;</a></h2>
+<p>The prerequisite checker runs on Windows. It checks installed software and selected commands and creates an HTML report grouped by track. Run it after installing the tools, and again after making changes.</p>
+<h3 id="download-and-run-the-checker">Download and run the checker<a class="headerlink" href="#download-and-run-the-checker" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Download the <a href="assets/downloads/prerequisites_check_latest.zip">latest prerequisite checker bundle</a>.</li>
+<li>Extract the ZIP file to a folder on your Windows computer. Keep <code>run-prerequisite-check.cmd</code> and <code>check-prerequisites.ps1</code> together in the extracted folder.</li>
+<li>Double-click <code>run-prerequisite-check.cmd</code>. Wait for the check to finish; the command window may close when it succeeds. If the check reports an error, read the message in the command window.</li>
+<li>Open <code>PSOC_DevCon_prerequisites_report.html</code> from the same folder in a web browser. The report is not opened automatically.</li>
+</ol>
+<p><img src="assets/images/checker-folder-illustration.svg" alt="Illustration of the extracted checker folder and generated report" style="width:1000px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="review-the-report">Review the report<a class="headerlink" href="#review-the-report" title="Permanent link">&para;</a></h3>
+<p>Find each track you plan to attend and review its summary and tool rows. The report shows the required and detected versions and detection details. The illustration below shows example statuses, not results from an actual computer.</p>
+<ul>
+<li><strong>Pass</strong>: The automated check found the tool and, when applicable, its version meets the checker's minimum.</li>
+<li><strong>Missing</strong>: The checker did not find the tool. Install it or check the detection details.</li>
+<li><strong>Outdated</strong>: The detected version is below the checker's minimum. Update the tool.</li>
+<li><strong>Review</strong>: Check the details and confirm the requirement manually. For example, the DEEPCRAFT Voice Assistant account requires manual confirmation.</li>
+<li><strong>Optional</strong>: The item was not found but is optional and does not affect the track summary.</li>
+<li><strong>Recommended</strong>: GitHub Copilot Chat was not found in VS Code. An AI assistant is highly recommended for advanced customizations but is not required; another AI assistant may be used. This status does not affect the track summary.</li>
+</ul>
+<p><img src="assets/images/checker-report-illustration.svg" alt="Illustration of prerequisite report status rows" style="width:1100px; max-width:100%; height:auto; display:block; margin:0 auto;" /></p>
+<p>The checker uses Windows installed-program entries and commands available on PATH; some packages or accounts need manual confirmation. A tool can be installed but not detected, so inspect the details and verify it manually if needed. The checker may not cover every prerequisite or reflect every version in the tables. For example, it accepts Power Suite 1.1.0 but flags versions below 1.2.0 for review; the matrix lists 1.2.0. Use the tables and course instructions as well as the report.</p>
+<h4 id="check-edge-protect-tools-on-path">Check Edge Protect Tools on PATH<a class="headerlink" href="#check-edge-protect-tools-on-path" title="Permanent link">&para;</a></h4>
+<p>The report checks the installed Edge Protect Security Suite and the <code>edgeprotecttools</code> command separately. The command-line check runs <code>edgeprotecttools version</code> and shows which executable the command prompt resolves first. If several copies are found, the report lists them and asks you to review PATH order, even if the first version meets the minimum. An older copy in a Python <code>Scripts</code> folder can take priority over the newer suite executable.</p>
+<p>To investigate, open a new Windows command prompt and run:</p>
+<div class="highlight"><pre><span></span><code>where edgeprotecttools
+edgeprotecttools version
+</code></pre></div>
+<p>The first path is the command that runs in that command prompt. If it is outdated or is not the intended copy, update or reorder PATH so that the desired Edge Protect Tools <code>tools\edgeprotecttools\bin</code> directory takes precedence, or update the Python-installed copy as appropriate. Reopen the command prompt and rerun the checker. A command in the current directory can also take precedence over PATH entries.</p>
+<h2 id="pre-requisite-courses-to-attend-the-devcon-training"><span id="_Pre-requisite_courses_to"></span>Pre-requisite courses to attend the DEVCON training<a class="headerlink" href="#pre-requisite-courses-to-attend-the-devcon-training" title="Permanent link">&para;</a></h2>
+<h3 id="psoctm-control">PSOC™ Control<a class="headerlink" href="#psoctm-control" title="Permanent link">&para;</a></h3>
+<h4 id="e3-power-suite">E3 Power Suite<a class="headerlink" href="#e3-power-suite" title="Permanent link">&para;</a></h4>
+<ul>
+<li>E2 Training attendance on PSC3M/P5 given previous years (2024 or 2025)</li>
+<li>alternatively do self-learning leveraging the training available on Infineon Academy at the following link:</li>
+</ul>
+<p><a href="https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session">https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session</a></p>
+<h4 id="psc3m6-delta">PSC3M6 Delta<a class="headerlink" href="#psc3m6-delta" title="Permanent link">&para;</a></h4>
+<ul>
+<li>E2 Training attendance on PSC3M/P5 given previous years (2024 or 2025)</li>
+<li>alternatively do self-learning leveraging the training available on Infineon Academy at the following link:</li>
+</ul>
+<p><a href="https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session">https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session</a></p>
+<h4 id="psoc-control-c3-motor-training">PSOC Control C3 Motor Training<a class="headerlink" href="#psoc-control-c3-motor-training" title="Permanent link">&para;</a></h4>
+<ul>
+<li>E2 Training attendance on PSC3M/P5 given previous years (2024 or 2025)</li>
+<li>alternatively do self-learning leveraging the training available on Infineon Academy at the following link:</li>
+</ul>
+<p><a href="https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session">https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&amp;query=PSOC%E2%84%A2+Control+C3+Session</a></p>
+<ul>
+<li>Also, it is not mandatory but for colleagues who attended motor training last time can do a refresher : self-learning leveraging the training available on Infineon Academy at the following link:</li>
+</ul>
+<p><a href="https://infineon-academy.csod.com/ui/lms-learning-details/app/material/43b370a4-bcfb-4d49-acb9-b24ba7b3f140">https://infineon-academy.csod.com/ui/lms-learning-details/app/material/43b370a4-bcfb-4d49-acb9-b24ba7b3f140</a></p>
+<h3 id="psoctm-edge">PSOC™ Edge<a class="headerlink" href="#psoctm-edge" title="Permanent link">&para;</a></h3>
+<h4 id="introduction-to-psoctm-edge">Introduction to PSOC™ Edge<a class="headerlink" href="#introduction-to-psoctm-edge" title="Permanent link">&para;</a></h4>
+<ul>
+<li>
+<p>Complete self-learning session.</p>
+<ul>
+<li>Available at <a href="https://github.com/Infineon/mtb-training-psoc-edge-e84-introduction">github</a>, with video at <a href="https://infineon-academy.csod.com/samldefault.aspx?ouid=1&amp;returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dE11A8A78-7FA0-44FE-8C2B-DDE1EF4F6E79">Infineon Academy</a>.</li>
+</ul>
+</li>
+</ul>
+<h4 id="getting-started-with-the-development-ecosystem-for-psoctm-edge-e84">Getting started with the development ecosystem for PSOC™ Edge E84<a class="headerlink" href="#getting-started-with-the-development-ecosystem-for-psoctm-edge-e84" title="Permanent link">&para;</a></h4>
+<ul>
+<li>
+<p>Complete Lab #1 (hello world) using VSCode.</p>
+<ul>
+<li>Self-learning session (using Eclipse) available at <a href="https://github.com/Infineon/mtb-training-psoc-edge-e84-intro-ecosystem">github</a>, with video at <a href="https://infineon-academy.csod.com/samldefault.aspx?ouid=1&amp;returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dC7F4F0FC-A976-4C1A-9A19-4C6C41C6238B">Infineon Academy</a>.</li>
+<li>Updated lab manual using VSCode available at <a href="https://luisreynosoifx.github.io/mtb-training-psoc-edge-e84-intro-ecosystem/pse84-introductory-ecosystem-e2-training-manual.html">https://luisreynosoifx.github.io/mtb-training-psoc-edge-e84-intro-ecosystem/pse84-introductory-ecosystem-e2-training-manual.html</a></li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.top", "navigation.expand", "toc.integrate", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of extracted checker files</title>
+  <desc id="desc">The folder contains two checker scripts and, after running them, an HTML report.</desc>
+  <rect width="1000" height="320" rx="8" fill="#f3f6f7"/>
+  <rect x="2" y="2" width="996" height="316" rx="7" fill="none" stroke="#9eafb3" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="48" rx="7" fill="#0b4f6c"/>
+  <text x="22" y="32" fill="#fff" font-family="Arial, sans-serif" font-size="21">Illustration: extracted prerequisite checker folder</text>
+  <g font-family="Arial, sans-serif" font-size="21" fill="#17202a">
+    <text x="26" y="89" font-weight="bold">Name</text>
+    <text x="26" y="138">run-prerequisite-check.cmd</text>
+    <text x="26" y="188">check-prerequisites.ps1</text>
+    <text x="26" y="238">PSOC_DevCon_prerequisites_report.html</text>
+    <text x="26" y="286" font-size="18" fill="#52606d">The report appears after the checker runs.</text>
+  </g>
+  <g stroke="#d7dfe3"><path d="M20 101H980"/><path d="M20 151H980"/><path d="M20 201H980"/></g>
+</svg>

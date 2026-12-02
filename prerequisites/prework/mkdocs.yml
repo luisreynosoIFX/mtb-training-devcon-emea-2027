@@ -1,0 +1,35 @@
+site_name: PSOC DEVCON EMEA 2027 prework
+site_description: Hands-on course prerequisites and setup instructions
+docs_dir: source
+site_dir: ../../docs/prework-html
+use_directory_urls: false
+
+theme:
+  name: material
+  logo: assets/images/infineon_logo.png
+  favicon: assets/images/favicon.png
+  palette:
+    primary: teal
+    accent: teal
+  features:
+    - navigation.top
+    - navigation.expand
+    - toc.integrate
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+nav:
+  - Prework: PSOC_Devcon_EMEA27.md
+
+markdown_extensions:
+  - tables
+  - sane_lists
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      toc_depth: 3
