@@ -11,7 +11,7 @@ Welcome to **Infineon PSOC™ DevCon EMEA 2027**.
 
 ## Tool Prerequisites
 
-1. Review the [combined class pre-work](https://luisreynosoifx.github.io/mtb-training-devcon-emea-2027/prework-html/PSOC_Devcon_EMEA27.html).
+1. Review the [combined class pre-work](https://luisreynosoifx.github.io/psoc-training-devcon-emea-2027/prework-html/PSOC_Devcon_EMEA27.html).
 2. Check pre-requisites for all tracks and sessions you are planning to attend.
 3. Follow instructions to install **ALL the recommended tools** before the event.
 4. Run the [pre-requisite check scripts](./prerequisites/prerequisites_check_latest.zip) to confirm installation.
@@ -44,7 +44,7 @@ For any questions or issues, contact:
 | Session                                                           | Prerequisite                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Introduction to PSOC™ Edge                                        | Complete self-learning session. <br>Available at [github](https://github.com/Infineon/mtb-training-psoc-edge-e84-introduction), and video at [Infineon Academy](https://infineon-academy.csod.com/samldefault.aspx?ouid=1&returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dE11A8A78-7FA0-44FE-8C2B-DDE1EF4F6E79).                                                                                                                                         |
-| Getting started with the development ecosystem for PSOC™ Edge E84 | Complete Lab #1 (hello world) using VSCode.<br>Self-learning session (using Eclipse) available at [Infineon Academy](https://infineon-academy.csod.com/samldefault.aspx?ouid=1&returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dC7F4F0FC-A976-4C1A-9A19-4C6C41C6238B).<br>Updated lab manual using VSCode available [online](https://luisreynosoifx.github.io/mtb-training-devcon-emea-2027/edge-intro-ecosystem/PSE84_Introductory_Ecosystem_E2_Training_manual.html). |
+| Getting started with the development ecosystem for PSOC™ Edge E84 | Complete Lab #1 (hello world) using VSCode.<br>Self-learning session (using Eclipse) available at [Infineon Academy](https://infineon-academy.csod.com/samldefault.aspx?ouid=1&returnURL=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253dC7F4F0FC-A976-4C1A-9A19-4C6C41C6238B).<br>Updated lab manual using VSCode available [online](https://luisreynosoifx.github.io/psoc-training-devcon-emea-2027/edge-intro-ecosystem/PSE84_Introductory_Ecosystem_E2_Training_manual.html). |
 
 
 
