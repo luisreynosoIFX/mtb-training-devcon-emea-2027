@@ -44,14 +44,12 @@ Use this table to check ModusToolbox requirements for the DevCon tracks which yo
 | DEEPCRAFT Audio Enhancement Tech Pack | 1.3.0 | | ✓ | | ✓ | | |
 | ModusToolbox Audio SW Codecs Tech Pack | 1.0.3 | | ✓ | | ✓ | | |
 | ModusToolbox CAPSENSE and Multi-Sense | 1.6 | | | ✓ | ✓ | | |
-| ModusToolbox Motor Suite | 2.9 | ✓ | | | ✓ | | |
-| ModusToolbox Power Suite | 1.2.0* | ✓ | | | ✓ | | |
+| ModusToolbox Motor Suite GUI | 2.12 | ✓ | | | ✓ | | |
+| ModusToolbox Power Suite | 1.2.0 | ✓ | | | ✓ | | |
 | ModusToolbox LiveMonitoring | 1.0.x | ✓ | | | ✓ | | |
 | ModusToolbox Machine Learning Pack | 3.3.0 | | ✓ | | ✓ | | |
 | DEEPCRAFT Studio | 5.14.5788 | | ✓ | | ✓ | | |
 | DEEPCRAFT ModelConverter | 5.11.5765 | | ✓ | | ✓ | | |
-
-\* The source spreadsheet states that Power Suite 1.2.0 was expected at the beginning of October 2026.
 
 ### Install or Update ModusToolbox v3.9.0
 
@@ -100,7 +98,8 @@ Using the table at the front of this document, install or update **all** of the 
 
 | Tool | Version (or later) | PSOC™ Control | PSOC™ Edge | PSOC™ Multi-Sense | Gold training | Zephyr | ModusToolbox advanced |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Microsoft Visual Studio Code | 1.139 | | ✓ | ✓ | ✓ | | ✓ |
+| Microsoft Visual Studio Code | 1.139 | ✓ | ✓ | ✓ | ✓ | | ✓ |
+| Infineon ModusToolbox AI Assistant (VS Code extension) | - | ✓ | ✓ | | ✓ | | |
 | Tera Term, or other serial terminal | - | ✓ | ✓ | ✓ | ✓ | | ✓ |
 | Git for Windows | 2.55 | | | | | | ✓ |
 | Zephyr dependencies | - | | | | | ✓ | |
@@ -114,6 +113,7 @@ Using the table at the front of this document, install or update **all** of the 
 | Nmap | v7.98 | | ✓ | | | | |
 | Wireshark | v4.6.3 | | ✓ | | | | |
 | GitHub Copilot or other AI assistant | - | Recommended | Recommended | Recommended | Recommended | Recommended | Recommended |
+| MATLAB Simulink (Infineon FAE/SAE only) | R2025b | Recommended | | | | | |
 
 ### Tools shared across multiple tracks
 
@@ -138,6 +138,13 @@ Once installed, press **ctrl+shift+p** to open the command palette. Then type **
 <div class="figure-images">
 <img src="assets/images/image_008.png" alt="ModusToolbox™ for VS Code extension main page" style="width:1200px; max-width:100%; height:auto; display:block; margin:0 auto;" />
 </div>
+
+#### Install Infineon ModusToolbox AI Assistant for VS Code
+
+The [**Infineon ModusToolbox™ AI Assistant**](https://marketplace.visualstudio.com/items?itemName=InfineonAG.modustoolbox-ai) extension is required for the PSOC™ Control, PSOC™ Edge, and Gold tracks. It requires Visual Studio Code and the Infineon ModusToolbox™ for VS Code extension.
+
+1. In VS Code, click the **Extensions** icon and search for "ModusToolbox AI".
+2. Click **Infineon ModusToolbox™ AI Assistant**, then click **Install**. VS Code also installs the Infineon ModusToolbox™ for VS Code extension if it is not already installed.
 
 #### Install a serial terminal emulator (e.g. Tera Term)
 
@@ -189,6 +196,13 @@ J-Link drivers are needed to program and debug some kits, today the following ki
 <div class="figure-images">
 <img src="assets/images/image_012.png" alt="Add environment variable for J-Link" style="width:658px; max-width:100%; height:auto; display:block; margin:0 auto;" />
 </div>
+
+#### Install MATLAB Simulink R2025b (Infineon FAE/SAE only)
+
+MATLAB Simulink R2025b is not required, but it is recommended for internal Infineon FAEs and SAEs attending the PSOC™ Control track.
+
+1. Request MATLAB R2025b with Simulink and Embedded Coder from the Infineon IT Shop.
+2. Install the Embedded Coder support package for PSOC™ Control by following the instructions on [GitHub](https://github.com/Infineon/embedded-coder-support-for-psoc-control/blob/master/README.md).
 
 ### Additional tools for PSOC™ Edge
 
@@ -400,13 +414,13 @@ Find each track you plan to attend and review its summary and tool rows. The rep
 * **Missing**: The checker did not find the tool. Install it or check the detection details.
 * **Outdated**: The detected version is below the checker's minimum. Update the tool.
 * **Review**: Check the details and confirm the requirement manually. For example, the DEEPCRAFT Voice Assistant account requires manual confirmation.
-* **Optional**: The item was not found but is optional and does not affect the track summary.
+* **Optional**: The item was not found but is optional and does not affect the track summary. For example, MATLAB R2025b is optional for the PSOC™ Control track.
 * **Recommended**: GitHub Copilot Chat was not found in VS Code. An AI assistant is highly recommended for advanced customizations but is not required; another AI assistant may be used. This status does not affect the track summary.
 
 <img src="assets/images/checker-report-illustration.svg" alt="Illustration of prerequisite report status rows" style="width:1100px; max-width:100%; height:auto; display:block; margin:0 auto;" />
 
 
-The checker uses Windows installed-program entries and commands available on PATH; some packages or accounts need manual confirmation. A tool can be installed but not detected, so inspect the details and verify it manually if needed. The checker may not cover every prerequisite or reflect every version in the tables. For example, it accepts Power Suite 1.1.0 but flags versions below 1.2.0 for review; the matrix lists 1.2.0. Use the tables and course instructions as well as the report.
+The checker uses Windows installed-program entries and commands available on PATH; some packages or accounts need manual confirmation. A tool can be installed but not detected, so inspect the details and verify it manually if needed. The checker may not cover every prerequisite or reflect every version in the tables. Use the tables and course instructions as well as the report.
 
 #### Check Edge Protect Tools on PATH
 
@@ -439,12 +453,16 @@ The first path is the command that runs in that command prompt. If it is outdate
 
 <https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&query=PSOC%E2%84%A2+Control+C3+Session>
 
+Training material is also available on [GitHub](https://github.com/Infineon/psoc-training-control-c3-entry-main).
+
 #### PSOC Control C3 Motor Training
 
 * E2 Training attendance on PSC3M/P5 given previous years (2024 or 2025)
 * alternatively do self-learning leveraging the training available on Infineon Academy at the following link:
 
 <https://catalog.ap-sg-1.icp.infineon.com/pal-catalog?language=1&query=PSOC%E2%84%A2+Control+C3+Session>
+
+Training material is also available on [GitHub](https://github.com/Infineon/psoc-training-control-c3-entry-main).
 
 * Also, it is not mandatory but for colleagues who attended motor training last time can do a refresher : self-learning leveraging the training available on Infineon Academy at the following link:
 

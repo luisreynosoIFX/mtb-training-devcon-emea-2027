@@ -16,14 +16,15 @@ $requirements = @(
     [pscustomobject]@{ Name = 'DEEPCRAFT Audio Enhancement Tech Pack'; Minimum = '1.3.0'; Tracks = @('PSOC Edge','Gold'); Pattern = '^DEEPCRAFT Audio Enhancement Tech Pack' }
     [pscustomobject]@{ Name = 'ModusToolbox Audio SW Codecs Tech Pack'; Minimum = '1.0.3'; Tracks = @('PSOC Edge','Gold'); Pattern = '^ModusToolbox Audio SW Codecs Tech Pack' }
     [pscustomobject]@{ Name = 'ModusToolbox CAPSENSE and Multi-Sense'; Minimum = '1.6'; Tracks = @('PSOC Multi-Sense','Gold'); Pattern = '^ModusToolbox CAPSENSE and Multi-Sense' }
-    [pscustomobject]@{ Name = 'ModusToolbox Motor Suite'; Minimum = '2.9'; Tracks = @('PSOC Control','Gold'); Pattern = '^ModusToolbox Motor Suite' }
-    [pscustomobject]@{ Name = 'ModusToolbox Power Suite'; Minimum = '1.1.0'; Recommended = '1.2.0'; RecommendedNote = 'Version 1.2.0 will be released on Oct 12th'; Tracks = @('PSOC Control','Gold'); Pattern = '^ModusToolbox Power Suite' }
+    [pscustomobject]@{ Name = 'ModusToolbox Motor Suite GUI'; Minimum = '2.12'; Tracks = @('PSOC Control','Gold'); Pattern = '^ModusToolbox Motor Suite' }
+    [pscustomobject]@{ Name = 'ModusToolbox Power Suite'; Minimum = '1.2.0'; Tracks = @('PSOC Control','Gold'); Pattern = '^ModusToolbox Power Suite' }
     [pscustomobject]@{ Name = 'ModusToolbox LiveMonitoring'; Minimum = '1.0.x'; Tracks = @('PSOC Control','Gold'); Pattern = '^ModusToolbox Live ?Monitor' }
     [pscustomobject]@{ Name = 'ModusToolbox Machine Learning Pack'; Minimum = '3.3.0'; Tracks = @('PSOC Edge','Gold'); Pattern = '^ModusToolbox Machine Learning Pack' }
     [pscustomobject]@{ Name = 'DEEPCRAFT Studio'; Minimum = '5.14.5788'; Tracks = @('PSOC Edge','Gold'); Pattern = '^(DEEPCRAFT|Imagimob) Studio' }
     [pscustomobject]@{ Name = 'DEEPCRAFT ModelConverter'; Minimum = '5.11.5765'; Tracks = @('PSOC Edge','Gold'); Pattern = '^DEEPCRAFT Model ?Converter' }
-    [pscustomobject]@{ Name = 'Microsoft Visual Studio Code'; Minimum = '1.139'; Tracks = @('PSOC Edge','PSOC Multi-Sense','Gold','General MTB'); Pattern = '^Microsoft Visual Studio Code'; Commands = @('code') }
-    [pscustomobject]@{ Name = 'ModusToolbox for VS Code extension'; Minimum = '-'; Tracks = @('PSOC Edge','PSOC Multi-Sense','Gold','General MTB'); Extension = 'infineonag.modustoolbox-for-vscode'; NotFound = 'ModusToolbox for VS Code extension not found in VS Code' }
+    [pscustomobject]@{ Name = 'Microsoft Visual Studio Code'; Minimum = '1.139'; Tracks = @('PSOC Control','PSOC Edge','PSOC Multi-Sense','Gold','General MTB'); Pattern = '^Microsoft Visual Studio Code'; Commands = @('code') }
+    [pscustomobject]@{ Name = 'ModusToolbox for VS Code extension'; Minimum = '-'; Tracks = @('PSOC Control','PSOC Edge','PSOC Multi-Sense','Gold','General MTB'); Extension = 'infineonag.modustoolbox-for-vscode'; NotFound = 'ModusToolbox for VS Code extension not found in VS Code' }
+    [pscustomobject]@{ Name = 'Infineon ModusToolbox AI Assistant extension'; Minimum = '-'; Tracks = @('PSOC Control','PSOC Edge','Gold'); Extension = 'infineonag.modustoolbox-ai'; NotFound = 'Infineon ModusToolbox AI Assistant extension not found in VS Code' }
     [pscustomobject]@{ Name = 'Tera Term, or other serial terminal'; Minimum = '-'; Tracks = @('PSOC Control','PSOC Edge','PSOC Multi-Sense','Gold','General MTB'); Pattern = '^(Tera Term|PuTTY|CoolTerm|MobaXterm)' }
     [pscustomobject]@{ Name = 'Git for Windows'; Minimum = '2.55'; Tracks = @('General MTB'); Pattern = '^Git( version [\d.]+)?$'; Commands = @('git') }
     # Zephyr tools from zephyr-windows-training-prereqs; minimums from the Zephyr Getting Started Guide (others: presence only).
@@ -36,6 +37,7 @@ $requirements = @(
     [pscustomobject]@{ Name = 'Zephyr: gperf'; Minimum = '-'; Tracks = @('Zephyr'); Commands = @('gperf') }
     [pscustomobject]@{ Name = 'Zephyr: Device Tree Compiler (dtc)'; Minimum = '1.4.6'; Tracks = @('Zephyr'); Commands = @('dtc') }
     [pscustomobject]@{ Name = 'Zephyr: west'; Minimum = '-'; Tracks = @('Zephyr'); Commands = @('west'); Optional = $true; NotFound = 'Not found in PATH; west is installed into a Python virtual environment during the lab' }
+    [pscustomobject]@{ Name = 'MATLAB Simulink R2025b (Infineon FAE/SAE only)'; Minimum = 'R2025b'; Tracks = @('PSOC Control'); Pattern = '^MATLAB R(2025b|202[6-9][ab]|20[3-9]\d[ab])'; Optional = $true; NotFound = 'MATLAB R2025b or later not found. Recommended for Infineon FAE/SAE only; request it from the IT Shop.' }
     [pscustomobject]@{ Name = 'J-Link Driver'; Minimum = '9.74'; Tracks = @('PSOC Control','Gold'); Pattern = '^J-Link' }
     [pscustomobject]@{ Name = 'LLVM ARM Compiler'; Minimum = '19.1.5'; Tracks = @('PSOC Edge','Gold'); Pattern = 'LLVM|Arm Toolchain for Embedded'; Commands = @('clang'); Paths = @("$env:USERPROFILE\*llvm*\bin\clang.exe", "$env:USERPROFILE\*llvm*\*\bin\clang.exe", "$env:USERPROFILE\Infineon\Tools\*llvm*\bin\clang.exe", "$env:USERPROFILE\Infineon\Tools\*llvm*\*\bin\clang.exe", "C:\Infineon\Tools\*llvm*\bin\clang.exe", "C:\Infineon\Tools\*llvm*\*\bin\clang.exe") }
     [pscustomobject]@{ Name = 'Audacity'; Minimum = '3.7.5'; Tracks = @('PSOC Edge'); Pattern = '^Audacity' }
